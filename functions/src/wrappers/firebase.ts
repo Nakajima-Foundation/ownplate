@@ -31,9 +31,6 @@ export const secretKeys = [
   "LIFF_SALT",
   "LINE_MESSAGE_TOKEN",
   "LINE_SECRET_KEY",
-  "TWILIO_SID",
-  "TWILIO_TOKEN",
-  "TWILIO_PHONE",
 
   "SENTY_DSN",
 ];

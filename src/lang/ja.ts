@@ -304,12 +304,6 @@ const data = {
     printerDescription2:
       "有効にすると注文詳細ページに注文受付後、印刷ボタンが表示されます",
     printerDescriptionConfig: "自動印刷の設定はこちら",
-    phoneCall: "注文を電話で通知",
-    phoneCallDescription:
-      "オンラインで注文が入った時にお店の電話でお知らせします",
-    phoneCallNotice:
-      "現在は無料で提供しますが、電話の通話料がかかるため、この機能のみ将来有料機能となる可能性があります。その場合もこの機能をオンにしておいてもいきなり費用がかかることはありません。",
-    phoneCallNotification: "電話通知",
     emailNotification: "メール通知",
     emailNotificationTitle: "注文をメールで通知",
     emailNotificationDescription:

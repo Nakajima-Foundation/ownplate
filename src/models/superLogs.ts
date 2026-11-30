@@ -14,8 +14,7 @@ export type AdminLogData = {
   createdAt: Timestamp;
 };
 
-// restaurants/:id/log/:date/phoneLog。functions の notify2.ts（注文の電話）と
-// super/twilio.ts（試しの電話）が書く。試しの電話には orderId が無い。
+// restaurants/:id/log/:date/phoneLog。電話通知を終えるまでに書かれた記録で、試しの電話には orderId が無い。
 export type PhoneLogData = {
   id: string;
   restaurantId: string;

@@ -312,12 +312,6 @@ const data = {
     printerDescription2:
       "Si activé, un bouton d'impression s'affichera sur la page de détails de la commande après acceptation.",
     printerDescriptionConfig: "Paramètres d'impression automatique ici",
-    phoneCall: "Phone Notification",
-    phoneCallDescription:
-      "Notifie le magasin par téléphone lorsqu'une nouvelle commande en ligne arrive.",
-    phoneCallNotice:
-      "Actuellement fourni gratuitement, cette fonctionnalité pourra devenir payante à l'avenir en raison des frais d'appel. Dans ce cas, même si cette fonction est activée, aucun coût ne s'appliquera soudainement.",
-    phoneCallNotification: "Notification téléphonique",
     emailNotification: "Email Notification",
     emailNotificationTitle: "Email Notification",
     emailNotificationDescription: "Send an email when a new order comes in",

@@ -41,7 +41,6 @@ const base: RestaurantInfoData = {
   orderNotice: "",
   orderThanks: "",
 
-  phoneCall: false,
   enablePreline: false,
   emailNotification: false,
   enablePrinter: false,

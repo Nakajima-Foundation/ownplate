@@ -27,7 +27,6 @@ import {
   shopMessageId,
   shopMessageRecord,
 } from "./notify/shopMessageFormat";
-import * as twilio from "./notify/twilio";
 import * as ses from "./notify/ses";
 import { isWebPushConfigured, sendWebPush } from "./notify/webpush";
 import { createOrderPushData } from "./notify/webpushFormat";
@@ -378,36 +377,6 @@ const notifyOpenAdminScreen = async (
   });
 };
 
-const notifyByPhone = async (
-  db: Firestore,
-  restaurant: RestaurantInfoData,
-  p: {
-    restaurantId: string;
-    datestr: string;
-    orderId: string;
-    messageId: string;
-  },
-) => {
-  if (p.messageId !== "msg_order_placed" || !restaurant.phoneCall) {
-    return;
-  }
-  await twilio.phoneCall(restaurant);
-  await db
-    .doc(
-      `/restaurants/${p.restaurantId}/log/${p.datestr}/phoneLog/${p.orderId}`,
-    )
-    .set({
-      restaurantId: p.restaurantId,
-      date: p.datestr,
-      orderId: p.orderId,
-      phoneNumber: restaurant.phoneNumber,
-      updatedAt:
-        process.env.NODE_ENV !== "test"
-          ? FieldValue.serverTimestamp()
-          : Date.now(),
-    });
-};
-
 // 経路は互いから切り離す。ここを呼ぶのは注文の確定や capture が済んだあとなので、
 // 1つ落ちただけで残りを止めると、店にはどの経路でも届かなくなる。
 export const notifyRestaurant = async (
@@ -482,7 +451,6 @@ export const notifyRestaurant = async (
         run: () =>
           notifyRestaurantByWebPush(db, { ...where, restaurantName, subject }),
       },
-      { name: "phone", run: () => notifyByPhone(db, restaurant, where) },
     ],
     (name, error) => {
       console.error("notifyRestaurant: a delivery path failed", {

@@ -309,12 +309,6 @@ const data = {
     printerDescription2:
       "Saat diaktifkan, tombol cetak akan muncul di halaman detail pesanan setelah penerimaan pesanan",
     printerDescriptionConfig: "Pengaturan cetak otomatis di sini",
-    phoneCall: "Notifikasi pesanan melalui telepon",
-    phoneCallDescription:
-      "Notifikasi melalui telepon toko saat ada pesanan online",
-    phoneCallNotice:
-      "Saat ini disediakan gratis, tetapi karena ada biaya panggilan telepon, fitur ini mungkin menjadi fitur berbayar di masa depan. Dalam kasus tersebut, tidak akan ada biaya tiba-tiba meskipun Anda mengaktifkan fitur ini.",
-    phoneCallNotification: "Notifikasi telepon",
     emailNotification: "Notifikasi email",
     emailNotificationTitle: "Notifikasi pesanan melalui email",
     emailNotificationDescription:

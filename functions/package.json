@@ -15,8 +15,6 @@
     "o_tests": "NODE_ENV=test tsx ./node_modules/mocha/bin/mocha --recursive tests/order_test.ts",
     "oc_tests": "NODE_ENV=test tsx ./node_modules/mocha/bin/mocha --recursive tests/order_change_test.ts",
     "n_tests": "NODE_ENV=test tsx ./node_modules/mocha/bin/mocha --recursive tests/notify_test.ts --timeout 30000",
-    "t_tests": "NODE_ENV=test tsx ./node_modules/mocha/bin/mocha --recursive tests/twilio_test.ts",
-    "t2_tests": "NODE_ENV=test tsx ./node_modules/mocha/bin/mocha --recursive tests/twilio2_test.ts  --timeout 30000",
     "s_tests": "NODE_ENV=test tsx ./node_modules/mocha/bin/mocha --recursive tests/subaccount_test.ts",
     "mailtests": "NODE_ENV=test tsx ./node_modules/mocha/bin/mocha --recursive tests/sms_test.ts",
     "smaregitests": "NODE_ENV=test tsx ./node_modules/mocha/bin/mocha --recursive tests/smaregi_test.ts",
@@ -45,7 +43,6 @@
     "receiptline": "^4.0.4",
     "sharp": "^0.35.5",
     "stripe": "~22.6.2",
-    "twilio": "^6.3.1",
     "uuid": "^14.0.3",
     "validator": "^13.15.35",
     "xmlbuilder": "^15.1.1"

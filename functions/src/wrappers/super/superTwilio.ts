@@ -1,21 +1,16 @@
-import { getFirestore } from "firebase-admin/firestore";
-import { onCall } from "firebase-functions/v2/https";
+import { HttpsError, onCall } from "firebase-functions/v2/https";
 
-import { superTwilioCall } from "../../functions/super/twilio";
-import { enforceAppCheck, requireAppCheck, secretKeys } from "../firebase";
+import { enforceAppCheck, requireAppCheck } from "../firebase";
 
-const db = getFirestore();
-
+// 電話通知は終えた。関数を消すと deploy が削除の確認で止まるので、登録だけ残して断る。
 export default onCall(
   {
     region: "asia-northeast1",
-    memory: "1GiB",
     enforceAppCheck,
     maxInstances: 5,
-    secrets: secretKeys,
   },
   async (context) => {
     requireAppCheck(context);
-    return await superTwilioCall(db, context.data, context);
+    throw new HttpsError("failed-precondition", "Phone call notification has ended.");
   },
 );

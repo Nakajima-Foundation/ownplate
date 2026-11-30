@@ -11,7 +11,6 @@
         <td>削除</td>
         <td>メニュー数</td>
         <td></td>
-        <td>電話通知</td>
         <td>宅配</td>
         <td>印刷</td>
         <td>EC</td>
@@ -52,9 +51,6 @@
         </td>
         <td>
           {{ moment(restaurant.createdAt.toDate()).format("YYYY/MM/DD HH:mm") }}
-        </td>
-        <td>
-          {{ !!restaurant.phoneCall ? "o" : "-" }}
         </td>
         <td>
           {{ !!restaurant.enableDelivery ? "o" : "-" }}

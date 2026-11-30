@@ -308,12 +308,6 @@ const data = {
     printerDescription2:
       "Khi bật, nút in sẽ hiển thị ở trang chi tiết đơn hàng sau khi nhận đơn",
     printerDescriptionConfig: "Cài đặt in tự động tại đây",
-    phoneCall: "Thông báo đơn hàng qua điện thoại",
-    phoneCallDescription:
-      "Thông báo qua điện thoại cửa hàng khi có đơn hàng trực tuyến",
-    phoneCallNotice:
-      "Hiện tại cung cấp miễn phí, nhưng do phát sinh phí gọi, chức năng này có thể trở thành tính năng trả phí trong tương lai. Trong trường hợp đó, sẽ không phát sinh phí đột ngột dù bạn đã bật chức năng này.",
-    phoneCallNotification: "Thông báo điện thoại",
     emailNotification: "Thông báo email",
     emailNotificationTitle: "Thông báo đơn hàng qua email",
     emailNotificationDescription:

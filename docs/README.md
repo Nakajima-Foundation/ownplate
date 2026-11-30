@@ -9,7 +9,7 @@
 
 # 仕様
 - [Database](./DATABASE.md)
-- [Line, メール, 電話通知の挙動](./NOTIFICATION.md)
+- [Line, メール, Web Push 通知の挙動](./NOTIFICATION.md)
 - [Web Push (PWA) の設定](./WEBPUSH.md)
 - [更新履歴(ChangeLog)の仕様](./NEWS.md)
 - [Order Stateの仕様メモ](./ORDER_STATE.md)

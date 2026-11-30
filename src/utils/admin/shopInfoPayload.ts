@@ -27,7 +27,6 @@ export const getEditShopInfo = (
     location: shopInfo.location,
     place_id: shopInfo.place_id,
     phoneNumber: shopInfo.phoneNumber,
-    phoneCall: shopInfo.phoneCall,
     emailNotification: shopInfo.emailNotification,
     enablePrinter: shopInfo.enablePrinter,
     enableLunchDinner: shopInfo.enableLunchDinner || false,

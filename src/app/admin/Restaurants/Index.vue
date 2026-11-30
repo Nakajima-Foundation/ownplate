@@ -786,24 +786,6 @@
               </div>
             </div>
 
-            <!-- Phone Call -->
-            <div class="mt-4 ml-8">
-              <a id="phoneCall" />
-              <div class="pb-2 text-sm font-bold">
-                {{ $t("editRestaurant.phoneCall") }}
-              </div>
-              <div class="rounded-lg bg-black/5 p-4">
-                <Checkbox class="mr-2" v-model="editShopInfo.phoneCall">
-                  <span class="text-sm font-bold">
-                    {{ $t("editRestaurant.phoneCallDescription") }}
-                  </span>
-                </Checkbox>
-                <div class="pt-2 text-xs">
-                  {{ $t("editRestaurant.phoneCallNotice") }}
-                </div>
-              </div>
-            </div>
-
             <!-- Line -->
             <div class="mt-4 ml-8">
               <a id="phoneCall" />
