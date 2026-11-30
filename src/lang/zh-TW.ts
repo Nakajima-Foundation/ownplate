@@ -294,11 +294,6 @@ const data = {
     printerDescription: "可使用藍芽連線的 Star 精密印表機列印訂單資訊",
     printerDescription2: "啟用後，接單後在訂單詳情頁顯示列印按鈕",
     printerDescriptionConfig: "自動列印設定在此",
-    phoneCall: "透過電話通知訂單",
-    phoneCallDescription: "線上下單時透過店鋪電話通知",
-    phoneCallNotice:
-      "目前免費提供，但因電話通話產生費用，此功能將來可能收費。屆時即使開啟此功能，也不會突然產生費用。",
-    phoneCallNotification: "電話通知",
     emailNotification: "郵件通知",
     emailNotificationTitle: "透過郵件通知訂單",
     emailNotificationDescription: "線上下單時透過郵件通知",

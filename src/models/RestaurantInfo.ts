@@ -35,7 +35,6 @@ export interface RestaurantInfoData {
   orderNotice: string;
   orderThanks: string;
 
-  phoneCall: boolean;
   enablePreline: boolean;
   emailNotification: boolean;
   enablePrinter: boolean; // for debug

@@ -122,10 +122,6 @@ export interface StripeDeleteRestaurantCardData {
 }
 
 // Super admin function call types
-export interface SuperTwilioCallData {
-  restaurantId: string;
-}
-
 export interface DispatchData {
   cmd: string;
   uid: string;

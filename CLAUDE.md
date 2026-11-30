@@ -15,7 +15,7 @@ OwnPlate は飲食店向けのテイクアウト注文サービス。Firebase + 
 - バックエンド: Firebase Functions / Express / Firestore
 - 決済: Stripe Connect（OAuth で店舗オーナーが自分の Stripe アカウントを連携するマーケットプレイス型）+ PaymentIntent API（注文ごとに各オーナーの Stripe アカウント上で決済）
 - 監視: Sentry（フロント・バックエンド両方）
-- 通知: Twilio (SMS・電話) / Nodemailer (メール) / LINE (LIFF) / Web Push (FCM, 管理画面の PWA)
+- 通知: AWS SNS (SMS) / Nodemailer (メール) / LINE (LIFF) / Web Push (FCM, 管理画面の PWA)
 - E2E: Playwright
 - パッケージ管理: yarn（ルート・`functions/` 独立）
 
@@ -57,7 +57,7 @@ i18n キー（特に新規キー）を追加・変更するときは、 **`src/l
 | `yarn ci_test` | CI 相当（image / validator / mail_template / svg / webpush） |
 | `yarn tests` | mocha で全 `tests/*_test.ts` を再帰実行 |
 
-個別 mocha テストは頭文字で呼び分ける: `o_tests`（order）/ `oc_tests`（order_change）/ `n_tests`（notify）/ `t_tests`・`t2_tests`（twilio）/ `s_tests`（subaccount）/ `d_tests`（dl）/ `e_tests`（express）/ `smaregitests` ほか。
+個別 mocha テストは頭文字で呼び分ける: `o_tests`（order）/ `oc_tests`（order_change）/ `n_tests`（notify）/ `s_tests`（subaccount）/ `d_tests`（dl）/ `e_tests`（express）/ `smaregitests` ほか。
 
 単一ファイルを直接叩く例:
 

@@ -174,17 +174,6 @@
           </div>
         </router-link>
 
-        <router-link :to="'/admin/restaurants/' + restaurantid + '#phoneCall'">
-          <div :class="shopInfo.phoneCall ? 'text-green-600' : 'text-black/40'">
-            <div class="text-sm font-bold">
-              {{ $t("editRestaurant.phoneCallNotification") }}
-            </div>
-            <div class="text-base font-bold">
-              {{ shopInfo.phoneCall ? "ON" : "OFF" }}
-            </div>
-          </div>
-        </router-link>
-
         <router-link :to="'/admin/restaurants/' + restaurantid + '/linelist'">
           <div :class="lineEnable ? 'text-green-600' : 'text-black/40'">
             <div class="text-sm font-bold">

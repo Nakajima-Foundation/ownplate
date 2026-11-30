@@ -303,11 +303,6 @@ const data = {
     printerDescription2:
       "활성화하면 주문 상세 페이지에서 주문 접수 후 인쇄 버튼이 표시됩니다",
     printerDescriptionConfig: "자동 인쇄 설정은 여기",
-    phoneCall: "주문을 전화로 알림",
-    phoneCallDescription: "온라인 주문이 들어오면 매장 전화로 알립니다",
-    phoneCallNotice:
-      "현재는 무료로 제공되지만, 전화 통화료가 발생하므로 이 기능은 향후 유료가 될 수 있습니다. 그러한 경우에도 이 기능을 켠 채로 두어도 갑자기 비용이 발생하지는 않습니다.",
-    phoneCallNotification: "전화 알림",
     emailNotification: "이메일 알림",
     emailNotificationTitle: "주문을 이메일로 알림",
     emailNotificationDescription: "온라인 주문이 들어오면 이메일로 알립니다",

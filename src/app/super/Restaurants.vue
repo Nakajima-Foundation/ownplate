@@ -8,11 +8,6 @@
       <div>
         {{ restaurantData.restaurantName }}
       </div>
-      <div>
-        <button @click="phone" class="mt-4 h-9 rounded-full bg-green-400 px-4">
-          phone
-        </button>
-      </div>
     </div>
   </div>
 </template>
@@ -20,8 +15,6 @@
 <script lang="ts">
 import { defineComponent, ref } from "vue";
 import type { RestaurantInfoData } from "@/models/RestaurantInfo";
-
-import { superTwilio } from "@/lib/firebase/functions";
 
 import BackButton from "@/components/BackButton.vue";
 
@@ -52,14 +45,8 @@ export default defineComponent({
       restaurantData.value = restaurantDoc.data() || {};
     });
 
-    const phone = async () => {
-      if (confirm("ok")) {
-        await superTwilio({ restaurantId });
-      }
-    };
     return {
       restaurantData,
-      phone,
       backUrl: getBackUrl(),
     };
   },

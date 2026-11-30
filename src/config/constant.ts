@@ -356,9 +356,6 @@ export type DiscountMethod = "amount" | "ratio";
 export type PromotionType = "discount" | "onetimeCoupon" | "multipletimesCoupon";
 export type PaymentRestrictions = "stripe" | "instore" | null;
 
-export const twiml_neworder =
-  "<Response><Say language=\"ja-jp\">こんにちは。わたしは、おもちかえりどっとこむです。あたらしいオーダーが入りました。かくにんをよろしくおねがいいたします。おもちかえりどっとこむでした。</Say></Response>";
-
 export const timeList = [
   null,
   "00:00 AM",
