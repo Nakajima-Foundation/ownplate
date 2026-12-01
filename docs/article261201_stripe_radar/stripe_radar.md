@@ -8,6 +8,8 @@ Stripe の Radar（カード決済の不正利用を検知する機能）の料�
 
 何もしなければ、2027年1月22日から Radar Standard の料金がかかります。Radar Standard の料金は、審査した取引1件ごとに¥8です。
 
+Radar for Fraud Teams を使っていたお店は、Radar Plus になり、審査した取引1件ごとに¥11がかかります。
+
 ## 追加料金がかからないようにするには
 
 Radar Lite を選んでください。Radar Lite は追加料金がかかりません。料金は決済手数料3.6%に含まれています。

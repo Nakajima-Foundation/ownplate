@@ -1092,7 +1092,7 @@ const data = {
     stripeRadarNotice: {
       title:
         "Stripe fraud detection (Radar) pricing changes on January 22, 2027",
-      body: "If your restaurant has used Radar at standard pricing since before July 29, 2026, you will be charged ¥8 per screened transaction unless you take action. Switching to Radar Lite adds no extra fee.",
+      body: "If your restaurant has used Radar at standard pricing since before July 29, 2026, you will be charged a fee such as ¥8 per screened transaction unless you take action. Switching to Radar Lite adds no extra fee.",
       link: "Details and how to switch",
     },
     notes: {

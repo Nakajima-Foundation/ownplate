@@ -1111,7 +1111,7 @@ const data = {
     stripeRadarNotice: {
       title:
         "La tarification de la détection de fraude de Stripe (Radar) change le 22 janvier 2027",
-      body: "Si votre restaurant utilise Radar au tarif standard depuis avant le 29 juillet 2026, des frais de ¥8 par transaction examinée s'appliqueront sauf si vous agissez. Passer à Radar Lite n'entraîne aucun frais supplémentaire.",
+      body: "Si votre restaurant utilise Radar au tarif standard depuis avant le 29 juillet 2026, des frais (par exemple ¥8 par transaction examinée) s'appliqueront sauf si vous agissez. Passer à Radar Lite n'entraîne aucun frais supplémentaire.",
       link: "Détails et procédure de changement",
     },
     notes: {
