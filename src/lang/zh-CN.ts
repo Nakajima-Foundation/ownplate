@@ -1039,6 +1039,11 @@ const data = {
       title: "电话通知已于 2026年11月30日 结束",
       body: "今后请使用推送通知。在各店铺订单页面点击铃铛图标打开「通知设置」，即可登记接收通知的设备。",
     },
+    stripeRadarNotice: {
+      title: "Stripe 欺诈检测（Radar）的费用将于 2027年1月22日 起变更",
+      body: "自 2026年7月29日 之前就以标准费用使用 Radar 的店铺，如不采取任何操作，每笔经审查的交易将收取 ¥8。切换到 Radar Lite 则不会产生额外费用。",
+      link: "查看详细说明和切换方法",
+    },
     notes: {
       title: "注意",
       userRestaurantsTitle: "关于客户用店铺列表",

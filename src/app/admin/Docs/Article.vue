@@ -20,6 +20,7 @@
       <stripe_payouts v-if="articleId === 'article240817_stripe_payouts'" />
       <discounts v-if="articleId === 'article250315_discounts'" />
       <totp_2fa_user_guide v-if="articleId === 'totp_2fa_user_guide'" />
+      <stripe_radar v-if="articleId === 'article261201_stripe_radar'" />
     </div>
   </div>
 </template>
@@ -42,6 +43,7 @@ import stripe_payouts from "../../../../docs/article240817_stripe_payouts/stripe
 
 import discounts from "../../../../docs/article250315_discounts/discounts.md";
 import totp_2fa_user_guide from "../../../../docs/totp_2fa_user_guide.md";
+import stripe_radar from "../../../../docs/article261201_stripe_radar/stripe_radar.md";
 
 const articles: { [key: string]: string } = {
   article230930_line_official_account: linenews,
@@ -52,6 +54,7 @@ const articles: { [key: string]: string } = {
   article240817_stripe_payouts: stripe_payouts,
   article250315_discounts: discounts,
   totp_2fa_user_guide,
+  article261201_stripe_radar: stripe_radar,
 };
 
 export default defineComponent({
@@ -65,6 +68,7 @@ export default defineComponent({
     stripe_payouts,
     discounts,
     totp_2fa_user_guide,
+    stripe_radar,
   },
   setup() {
     const route = useRoute();

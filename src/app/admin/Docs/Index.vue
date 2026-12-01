@@ -151,6 +151,14 @@
           >
           <span class="text-xs opacity-50">(2025/11/29)</span>
         </div>
+        <div>
+          <router-link
+            to="/admin/docs/articles/article261201_stripe_radar/"
+            class="text-op-teal inline-flex items-center justify-center text-sm font-bold"
+            >Stripe の不正利用検知（Radar）の料金変更について</router-link
+          >
+          <span class="text-xs opacity-50">(2026/12/01)</span>
+        </div>
       </div>
 
       <div class="mt-4 text-sm font-bold">役立つリンク</div>
