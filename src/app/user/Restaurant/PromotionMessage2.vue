@@ -1,10 +1,16 @@
 <template>
   <span>
     <template v-if="promotion.discountMethod === 'amount'">
-      {{ $n(promotion.discountValue, "currency") }}値引き
+      {{
+        $t("promotion.discountOff", {
+          amount: $n(promotion.discountValue, "currency"),
+        })
+      }}
     </template>
     <template v-if="promotion.discountMethod === 'ratio'">
-      {{ promotion.discountValue }}% 値引き
+      {{
+        $t("promotion.discountOff", { amount: `${promotion.discountValue}%` })
+      }}
     </template>
   </span>
 </template>

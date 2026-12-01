@@ -676,6 +676,13 @@ const data = {
     clickHereToSignup: "Đăng ký mở cửa miễn phí tại đây",
   },
   promotion: {
+    discountOff: "Giảm {amount}",
+    discountUpTo: "Giảm tối đa {amount}",
+    ongoing: "Đang có khuyến mãi!",
+    purchaseOver: "Mua từ {amount} trở lên (đã gồm thuế)",
+    remainingForDiscount: "Mua thêm {remaining} để được {discount}",
+    withOnlinePayment: 'Khi chọn "Đặt hàng với thanh toán trực tuyến"',
+    withOnsitePayment: 'Khi chọn "Đặt hàng và thanh toán khi nhận"',
     heading: "Chiến dịch đang diễn ra",
     period: "Thời gian diễn ra: ",
     terms: "Điều kiện sử dụng: ",
@@ -1052,6 +1059,58 @@ const data = {
     },
     yes: "Có",
     yesOnce: "Có (1 lần)",
+    partnerSupportContact: "Liên hệ hỗ trợ",
+    fiveSteps: {
+      title: "5 bước để công khai cửa hàng",
+      step1: "1. Hãy chọn phương thức thanh toán.",
+      step1Link: "Cài đặt phương thức thanh toán tại đây.",
+      step2: "2. Hãy thêm nhà hàng và nhập thông tin cửa hàng.",
+      step2Link: "Thêm nhà hàng tại đây.",
+      step3: "3. Hãy đăng ký ít nhất hai món.",
+      step3Link: 'Thêm món từ "Menu" tại đây.',
+      step4: '4. Hãy chuyển cửa hàng sang "Công khai".',
+      step4Link: 'Chuyển sang công khai từ "Thay đổi thông tin cửa hàng".',
+      step5: "5. Hãy đăng ký để được hiển thị trong danh sách. (Tùy chọn)",
+    },
+    docs: {
+      manualsTitle: "Danh sách hướng dẫn",
+      opensPdfInNewTab: "(Tệp PDF sẽ mở trong tab mới. Chỉ có tiếng Nhật)",
+      manualDescription:
+        "Hướng dẫn từ khi bắt đầu đến cài đặt và cách dùng cơ bản",
+      deliveryManualDescription:
+        "Hướng dẫn chức năng giao hàng do cửa hàng tự giao",
+      printerManualDescription:
+        "Hướng dẫn chức năng in bằng máy in bếp của Star Micronics",
+      tipsDescription:
+        "Tổng hợp thông tin hữu ích cho việc vận hành bán mang đi",
+      featuresTitle: "Giới thiệu chức năng (tiếng Nhật)",
+      featureList: "Danh sách chức năng",
+      usefulLinksTitle: "Liên kết hữu ích",
+      news: "Danh sách cập nhật",
+      newsDescription:
+        "Thông tin cập nhật của Omochikaeri. Hãy xem tại đây để biết các chức năng được thêm hoặc thay đổi.",
+      noteDescription:
+        "Bài viết không định kỳ giới thiệu chức năng mới, cách tận dụng và giới thiệu cửa hàng.",
+      contact: "Liên hệ",
+      contactDescription:
+        "Nơi tiếp nhận thắc mắc và yêu cầu về việc sử dụng Omochikaeri. Nếu có câu hỏi về đơn mang đi hoặc giao hàng, vui lòng liên hệ trực tiếp với cửa hàng",
+      faq: "Câu hỏi thường gặp",
+      articles: {
+        lineOfficialAccount:
+          "Cách liên kết Omochikaeri với tài khoản LINE chính thức của nhà hàng",
+        lunchAndDinner: "Chuyển đổi bữa trưa/bữa tối",
+        outOfStock: "Về hết hàng/hết hàng hôm nay",
+        leadTimeManagement:
+          "Hướng dẫn cài đặt giờ mở cửa và thời gian chuẩn bị: phù hợp nhiều mô hình kinh doanh, từ cơm hộp đến suất ăn",
+        configurationsOfDishes:
+          "Tận dụng cài đặt sản phẩm: tùy chọn, chuyển đổi bữa trưa/tối, ngày và giờ ngừng bán",
+        stripePayouts:
+          "Cách kiểm tra và cài đặt lịch chuyển tiền khi dùng thanh toán trực tuyến (Stripe)",
+        discounts: "Chức năng giảm giá",
+        totp2fa: "Hướng dẫn xác thực hai bước (TOTP 2FA)",
+        stripeRadar: "Thay đổi phí phát hiện gian lận của Stripe (Radar)",
+      },
+    },
     no: "Không",
     promotion: {
       amount: "Số tiền",
@@ -1497,6 +1556,16 @@ const data = {
       messagingAccessToken: "Messaging API: Channel Access Token",
       callbackUrl: "LINE Login: Callback URL",
       showBelow: "Nằm ở phần dưới của cài đặt",
+      guide: {
+        loginClientId:
+          "Hãy sao chép Channel ID trong Basic settings của kênh LINE Login và nhập vào đây.",
+        loginChannelSecret:
+          "Hãy sao chép Channel secret trong Basic settings của kênh LINE Login và nhập vào đây.",
+        messagingAccessToken:
+          "Hãy sao chép Channel access token trong phần cài đặt Messaging API của kênh LINE Messaging API và nhập vào đây.",
+        callback:
+          'Hãy sao chép giá trị này và đặt làm "Callback URL" trong cài đặt LINE Login của kênh LINE Login.',
+      },
       enabled: "Kích hoạt",
       callbackURLCopyToLine:
         "Vui lòng sao chép giá trị này và cài đặt trong LINE.",

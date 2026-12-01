@@ -649,6 +649,13 @@ const data = {
     clickHereToSignup: "免费入驻注册请点此处",
   },
   promotion: {
+    discountOff: "减{amount}",
+    discountUpTo: "最多减{amount}",
+    ongoing: "活动进行中！",
+    purchaseOver: "购买满{amount}（含税）",
+    remainingForDiscount: "再买{remaining}即可{discount}",
+    withOnlinePayment: "以「在线支付下单」结算时",
+    withOnsitePayment: "以「现场支付下单」购买时",
     heading: "进行中的活动",
     period: "活动期间：",
     terms: "使用条件：",
@@ -1001,6 +1008,52 @@ const data = {
     },
     yes: "有",
     yesOnce: "有 (1 次)",
+    partnerSupportContact: "支持咨询",
+    fiveSteps: {
+      title: "发布店铺的5个步骤",
+      step1: "1. 请选择支付方式。",
+      step1Link: "在此设置支付方式。",
+      step2: "2. 请添加餐厅并填写店铺信息。",
+      step2Link: "在此添加餐厅。",
+      step3: "3. 请登记至少两道菜品。",
+      step3Link: "在此从「菜单」添加菜品。",
+      step4: "4. 请将店铺设为「公开」。",
+      step4Link: "可在「修改店铺信息」中设为公开。",
+      step5: "5. 请申请在列表中展示。(可选)",
+    },
+    docs: {
+      manualsTitle: "说明书一览",
+      opensPdfInNewTab: "(PDF 文件将在新标签页中打开。仅提供日语)",
+      manualDescription: "从开始使用到基本设置和用法的说明书",
+      deliveryManualDescription: "自营配送功能的说明书",
+      printerManualDescription:
+        "使用 Star Micronics 厨房打印机打印功能的说明书",
+      tipsDescription: "汇总了对外带经营有帮助的信息",
+      featuresTitle: "功能介绍（日语）",
+      featureList: "功能一览",
+      usefulLinksTitle: "实用链接",
+      news: "更新一览",
+      newsDescription: "Omochikaeri 的更新信息。功能的新增或变更请在此查看。",
+      noteDescription:
+        "不定期介绍 Omochikaeri 新增功能的说明、使用方法以及店铺介绍等。",
+      contact: "联系我们",
+      contactDescription:
+        "关于使用 Omochikaeri 的疑问和需求的咨询窗口。关于外带/外送订单的问题，请直接联系各店铺",
+      faq: "常见问题",
+      articles: {
+        lineOfficialAccount: "Omochikaeri 与餐厅 LINE 官方账号的关联方法",
+        lunchAndDinner: "午餐/晚餐切换",
+        outOfStock: "关于售罄/今日售罄",
+        leadTimeManagement:
+          "营业时间、备餐时间等设置指南：从便当到团餐，适用多种经营模式",
+        configurationsOfDishes:
+          "商品设置的使用方法：选项、午餐/晚餐切换、停售日期/时间",
+        stripePayouts: "使用在线支付（Stripe）时入账计划的确认与设置方法",
+        discounts: "折扣功能",
+        totp2fa: "两步验证（TOTP 2FA）用户指南",
+        stripeRadar: "关于 Stripe 欺诈检测（Radar）费用变更",
+      },
+    },
     no: "无",
     promotion: {
       amount: "金额",
@@ -1412,6 +1465,15 @@ const data = {
       messagingAccessToken: "Messaging API: 频道访问令牌",
       callbackUrl: "LINE 登录: 回调 URL",
       showBelow: "在设置的下方",
+      guide: {
+        loginClientId: "请复制 LINE 登录渠道基本设置中的渠道 ID 并在此设置。",
+        loginChannelSecret:
+          "请复制 LINE 登录渠道基本设置中的渠道密钥并在此设置。",
+        messagingAccessToken:
+          "请复制 LINE Messaging API 的 Messaging API 设置中的渠道访问令牌并在此设置。",
+        callback:
+          "请复制此值，并将其设置为 LINE 登录渠道 LINE 登录设置中的「回调 URL」。",
+      },
       enabled: "启用",
       callbackURLCopyToLine: "请复制此值并设置到 LINE。",
     },

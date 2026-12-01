@@ -668,6 +668,13 @@ const data = {
     clickHereToSignup: "무료 입점 등록은 여기",
   },
   promotion: {
+    discountOff: "{amount} 할인",
+    discountUpTo: "최대 {amount} 할인",
+    ongoing: "캠페인 진행 중!",
+    purchaseOver: "{amount}(세금 포함) 이상 구매",
+    remainingForDiscount: "{remaining} 더 구매하면 {discount}",
+    withOnlinePayment: "「온라인 결제로 주문」 시",
+    withOnsitePayment: "「현장 결제로 주문」 시",
     heading: "진행 중인 캠페인",
     period: "진행 기간：",
     terms: "이용 조건：",
@@ -1042,6 +1049,54 @@ const data = {
     },
     yes: "있음",
     yesOnce: "있음 (1회)",
+    partnerSupportContact: "지원 문의",
+    fiveSteps: {
+      title: "매장을 공개하기까지의 5단계",
+      step1: "1. 결제 방법을 선택해 주세요.",
+      step1Link: "결제 방법 설정은 여기에서.",
+      step2: "2. 음식점을 추가하고 매장 정보를 입력해 주세요.",
+      step2Link: "음식점 추가는 여기에서.",
+      step3: "3. 메뉴를 2개 이상 등록해 주세요.",
+      step3Link: "메뉴 추가는 여기의 「메뉴」에서.",
+      step4: "4. 매장을 「공개」로 설정해 주세요.",
+      step4Link: "공개 설정 변경은 「매장 정보 변경」에서.",
+      step5: "5. 목록 게재를 신청해 주세요. (선택)",
+    },
+    docs: {
+      manualsTitle: "설명서 목록",
+      opensPdfInNewTab: "(PDF 파일이 새 탭에서 열립니다. 일본어만 제공)",
+      manualDescription: "도입부터 기본 설정과 사용법까지 담은 설명서입니다",
+      deliveryManualDescription: "자체 배달용 딜리버리 기능 설명서입니다",
+      printerManualDescription:
+        "스타 정밀 키친 프린터로 인쇄하는 기능의 설명서입니다",
+      tipsDescription: "테이크아웃 운영에 도움이 되는 정보를 모았습니다",
+      featuresTitle: "기능 소개 (일본어)",
+      featureList: "기능 목록",
+      usefulLinksTitle: "유용한 링크",
+      news: "업데이트 목록",
+      newsDescription:
+        "Omochikaeri의 업데이트 정보입니다. 기능 추가나 변경은 여기에서 확인해 주세요.",
+      noteDescription:
+        "Omochikaeri에 추가된 기능의 설명과 활용 방법, 매장 소개 등을 비정기적으로 소개합니다.",
+      contact: "문의하기",
+      contactDescription:
+        "Omochikaeri 이용에 관한 궁금한 점이나 요청을 받는 문의 창구입니다. 테이크아웃/배달 주문에 관한 매장 문의는 각 매장에 직접 해 주세요",
+      faq: "자주 묻는 질문",
+      articles: {
+        lineOfficialAccount: "Omochikaeri와 음식점 LINE 공식 계정 연동 방법",
+        lunchAndDinner: "런치/디너 전환",
+        outOfStock: "품절/오늘 품절에 대해",
+        leadTimeManagement:
+          "영업시간, 준비 시간 등 설정 가이드: 도시락부터 급식까지 다양한 비즈니스 모델에 대응",
+        configurationsOfDishes:
+          "상품 설정 활용법: 옵션, 런치/디너 전환, 판매 제외 날짜/시간",
+        stripePayouts:
+          "온라인 결제(Stripe) 이용 시 입금 일정 확인 및 설정 방법",
+        discounts: "할인 기능",
+        totp2fa: "2단계 인증(TOTP 2FA) 사용자 가이드",
+        stripeRadar: "Stripe 부정 이용 감지(Radar) 요금 변경 안내",
+      },
+    },
     no: "없음",
     promotion: {
       amount: "금액",
@@ -1471,6 +1526,16 @@ const data = {
       messagingAccessToken: "Messaging API: 채널 액세스 토큰",
       callbackUrl: "LINE 로그인: 콜백 URL",
       showBelow: "설정 아래쪽에 있습니다",
+      guide: {
+        loginClientId:
+          "LINE 로그인 채널의 채널 기본 설정에서 채널 ID를 복사해 설정해 주세요.",
+        loginChannelSecret:
+          "LINE 로그인 채널의 채널 기본 설정에서 채널 시크릿을 복사해 설정해 주세요.",
+        messagingAccessToken:
+          "LINE Messaging API의 Messaging API 설정에서 채널 액세스 토큰을 복사해 설정해 주세요.",
+        callback:
+          "이 값을 복사해 LINE 로그인 채널의 LINE 로그인 설정에 있는 「콜백 URL」에 설정해 주세요.",
+      },
       enabled: "활성화",
       callbackURLCopyToLine: "이 값을 복사하여 LINE에 설정해 주세요.",
     },

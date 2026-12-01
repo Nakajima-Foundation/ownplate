@@ -17,7 +17,9 @@
               </span>
             </div>
             <div class="cursor-pointer text-right font-bold" v-if="part.ask">
-              <a href="#" @click="openContact()">サポート問い合わせ</a>
+              <a href="#" @click="openContact()">{{
+                $t("admin.partnerSupportContact")
+              }}</a>
             </div>
           </div>
         </template>

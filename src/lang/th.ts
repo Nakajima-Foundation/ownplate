@@ -670,6 +670,13 @@ const data = {
     clickHereToSignup: "ลงทะเบียนเปิดร้านฟรี คลิกที่นี่",
   },
   promotion: {
+    discountOff: "ลด {amount}",
+    discountUpTo: "ลดสูงสุด {amount}",
+    ongoing: "กำลังจัดแคมเปญ!",
+    purchaseOver: "ซื้อตั้งแต่ {amount} ขึ้นไป (รวมภาษี)",
+    remainingForDiscount: "ซื้อเพิ่มอีก {remaining} รับ{discount}",
+    withOnlinePayment: 'เมื่อเลือก "สั่งซื้อพร้อมชำระเงินออนไลน์"',
+    withOnsitePayment: 'เมื่อเลือก "สั่งซื้อและชำระเงินเมื่อรับสินค้า"',
     heading: "แคมเปญที่กำลังจัด",
     period: "ช่วงเวลาจัด: ",
     terms: "เงื่อนไขการใช้: ",
@@ -1040,6 +1047,53 @@ const data = {
     },
     yes: "มี",
     yesOnce: "มี (1 ครั้ง)",
+    partnerSupportContact: "ติดต่อฝ่ายสนับสนุน",
+    fiveSteps: {
+      title: "5 ขั้นตอนก่อนเปิดร้านให้สาธารณะ",
+      step1: "1. เลือกวิธีการชำระเงิน",
+      step1Link: "ตั้งค่าวิธีการชำระเงินที่นี่",
+      step2: "2. เพิ่มร้านอาหารและกรอกข้อมูลร้าน",
+      step2Link: "เพิ่มร้านอาหารที่นี่",
+      step3: "3. ลงทะเบียนเมนูอย่างน้อย 2 รายการ",
+      step3Link: 'เพิ่มเมนูได้จาก "เมนู" ที่นี่',
+      step4: '4. ตั้งค่าร้านเป็น "เปิดเผย"',
+      step4Link: 'เปลี่ยนเป็นเปิดเผยได้จาก "แก้ไขข้อมูลร้าน"',
+      step5: "5. ยื่นขอลงรายชื่อในรายการร้าน (ไม่บังคับ)",
+    },
+    docs: {
+      manualsTitle: "รายการคู่มือ",
+      opensPdfInNewTab: "(ไฟล์ PDF จะเปิดในแท็บใหม่ มีเฉพาะภาษาญี่ปุ่น)",
+      manualDescription: "คู่มือตั้งแต่เริ่มใช้งานจนถึงการตั้งค่าและการใช้งานพื้นฐาน",
+      deliveryManualDescription: "คู่มือฟังก์ชันจัดส่งโดยร้านเอง",
+      printerManualDescription: "คู่มือฟังก์ชันพิมพ์ด้วยเครื่องพิมพ์ครัวของ Star Micronics",
+      tipsDescription: "รวบรวมข้อมูลที่เป็นประโยชน์ต่อการดำเนินงานแบบซื้อกลับบ้าน",
+      featuresTitle: "แนะนำฟังก์ชัน (ภาษาญี่ปุ่น)",
+      featureList: "รายการฟังก์ชัน",
+      usefulLinksTitle: "ลิงก์ที่เป็นประโยชน์",
+      news: "รายการอัปเดต",
+      newsDescription:
+        "ข้อมูลอัปเดตของ Omochikaeri ตรวจสอบฟังก์ชันที่เพิ่มหรือเปลี่ยนแปลงได้ที่นี่",
+      noteDescription:
+        "บทความแนะนำฟังก์ชันใหม่ วิธีใช้ และแนะนำร้านค้า เผยแพร่เป็นครั้งคราว",
+      contact: "ติดต่อเรา",
+      contactDescription:
+        "ช่องทางสอบถามข้อสงสัยหรือคำขอเกี่ยวกับการใช้ Omochikaeri หากมีคำถามเกี่ยวกับคำสั่งซื้อกลับบ้านหรือจัดส่ง กรุณาติดต่อร้านโดยตรง",
+      faq: "คำถามที่พบบ่อย",
+      articles: {
+        lineOfficialAccount: "วิธีเชื่อมต่อ Omochikaeri กับบัญชีทางการ LINE ของร้าน",
+        lunchAndDinner: "การสลับมื้อกลางวัน/มื้อเย็น",
+        outOfStock: "เกี่ยวกับสินค้าหมด/หมดวันนี้",
+        leadTimeManagement:
+          "คู่มือตั้งค่าเวลาทำการและเวลาเตรียมสินค้า: รองรับหลากหลายธุรกิจ ตั้งแต่ข้าวกล่องถึงอาหารกลางวันโรงเรียน",
+        configurationsOfDishes:
+          "การใช้การตั้งค่าสินค้า: ตัวเลือก การสลับมื้อกลางวัน/มื้อเย็น วันและเวลาที่งดขาย",
+        stripePayouts:
+          "วิธีตรวจสอบและตั้งค่ากำหนดการโอนเงินเมื่อใช้การชำระเงินออนไลน์ (Stripe)",
+        discounts: "ฟังก์ชันส่วนลด",
+        totp2fa: "คู่มือการยืนยันตัวตนสองขั้นตอน (TOTP 2FA)",
+        stripeRadar: "การเปลี่ยนแปลงค่าบริการตรวจจับการฉ้อโกงของ Stripe (Radar)",
+      },
+    },
     no: "ไม่มี",
     promotion: {
       amount: "จำนวนเงิน",
@@ -1470,6 +1524,16 @@ const data = {
       messagingAccessToken: "Messaging API: Channel Access Token",
       callbackUrl: "LINE Login: Callback URL",
       showBelow: "อยู่ด้านล่างของการตั้งค่า",
+      guide: {
+        loginClientId:
+          "คัดลอก Channel ID จาก Basic settings ของช่อง LINE Login แล้วนำมาตั้งค่าที่นี่",
+        loginChannelSecret:
+          "คัดลอก Channel secret จาก Basic settings ของช่อง LINE Login แล้วนำมาตั้งค่าที่นี่",
+        messagingAccessToken:
+          "คัดลอก Channel access token จากการตั้งค่า Messaging API ของช่อง LINE Messaging API แล้วนำมาตั้งค่าที่นี่",
+        callback:
+          'คัดลอกค่านี้ไปตั้งเป็น "Callback URL" ในการตั้งค่า LINE Login ของช่อง LINE Login',
+      },
       enabled: "เปิดใช้งาน",
       callbackURLCopyToLine: "กรุณาคัดลอกค่านี้และตั้งค่าใน LINE",
     },

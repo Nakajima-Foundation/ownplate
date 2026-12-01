@@ -672,6 +672,13 @@ const data = {
     clickHereToSignup: "無料の出店ご登録はこちら",
   },
   promotion: {
+    discountOff: "{amount}値引き",
+    discountUpTo: "最大{amount}値引き",
+    ongoing: "キャンペーン実施中！",
+    purchaseOver: "{amount}(税込)以上のご購入",
+    remainingForDiscount: "あと{remaining}購入すると{discount}",
+    withOnlinePayment: "「オンライン支払いで注文」で",
+    withOnsitePayment: "「受け取り払いで注文」で",
     heading: "開催中のキャンペーン",
     period: "開催期間：",
     terms: "ご利用条件：",
@@ -1047,6 +1054,56 @@ const data = {
     },
     yes: "あり",
     yesOnce: "あり(1回)",
+    partnerSupportContact: "サポート問い合わせ",
+    fiveSteps: {
+      title: "店舗を公開するまでの５ステップ",
+      step1: "1.お支払い方法を選択してください。",
+      step1Link: "支払い方法の設定はこちら。",
+      step2: "2.飲食店を追加して、店舗の情報を入力してください。",
+      step2Link: "飲食店の追加はこちら。",
+      step3: "3.メニューを２つ以上登録してください。",
+      step3Link: "メニュー追加はこちらの「メニュー」から。",
+      step4: "4.店舗を「公開」にしてください。",
+      step4Link: "公開への設定変更は「店情報の変更」から。",
+      step5: "5.リストの掲載の申請をしてください。(オプション)",
+    },
+    docs: {
+      manualsTitle: "説明書一覧",
+      opensPdfInNewTab: "(別タブでPDFファイルが開きます)",
+      manualDescription:
+        "おもちかえり.comの導入から基本的な設定/使い方の説明書です",
+      deliveryManualDescription: "自社配達のデリバリー機能の説明書です",
+      printerManualDescription:
+        "スター精密製のキッチンプリンターで印刷する機能の説明書です",
+      tipsDescription: "テイクアウト運営に役立つ情報をまとめています",
+      featuresTitle: "機能紹介",
+      featureList: "機能一覧",
+      usefulLinksTitle: "役立つリンク",
+      news: "更新一覧",
+      newsDescription:
+        "おもちかえり.comの更新情報です。機能の追加や変更はこちらを確認してください。",
+      noteDescription:
+        "おもちかえり.comに追加された機能の説明や活用方法、店舗紹介などを不定期紹介しています。",
+      contact: "お問い合わせ",
+      contactDescription:
+        "おもちかえり.comの利用に関して、不明点や要望などの問い合わせ窓口です。テイクアウト/デリバリー利用時の店舗への質問は各店舗へ直接問い合わせてください",
+      faq: "よくある質問と答え",
+      articles: {
+        lineOfficialAccount:
+          "おもちかえり.comと飲食店様LINE公式アカウントの連携方法",
+        lunchAndDinner: "ランチ/ディナー切り替え",
+        outOfStock: "売り切れ/本日売り切れについて",
+        leadTimeManagement:
+          "営業時間、受け渡し準備時間等の設定ガイド：お弁当から給食まで、多様なビジネスモデルに対応",
+        configurationsOfDishes:
+          "商品設定の活用方法：オプション、ランチ/ディナー切り替え、販売除外日/時間",
+        stripePayouts:
+          "オンライン決済(Stripe)利用時の入金スケジュールの確認と設定方法について",
+        discounts: "値引き機能",
+        totp2fa: "二段階認証（TOTP 2FA）ユーザーガイド",
+        stripeRadar: "Stripe の不正利用検知（Radar）の料金変更について",
+      },
+    },
     no: "なし",
     promotion: {
       amount: "金額",
@@ -1486,6 +1543,16 @@ const data = {
       messagingAccessToken: "Messaging API: チャンネルアクセストークン",
       callbackUrl: "LINEログイン:コールバックURL",
       showBelow: "設定の下のほうにあります",
+      guide: {
+        loginClientId:
+          "LINEログインチャンネルのチャンネル基本設定のチャンネルIDをコピーして設定してください。",
+        loginChannelSecret:
+          "LINEログインチャンネルのチャンネル基本設定のチャンネルシークレットをコピーして設定してください。",
+        messagingAccessToken:
+          "LINE Messaging APIのMessaging API設定のチャンネルアクセストークンをコピーして設定してください。",
+        callback:
+          "この値をコピーして、LINEログインチャンネルのLINEログイン設定の「コールバックURL」に設定してください。",
+      },
       enabled: "有効にする",
       callbackURLCopyToLine: "この値をコピーしてLINE側に設定をしてください。",
     },

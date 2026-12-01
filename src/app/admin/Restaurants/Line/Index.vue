@@ -139,13 +139,13 @@
         <div class="bg-white p-4">
           <div v-if="iType == 'loginClientId'">
             <div class="text-sm font-bold">
-              LINEログインチャンネルのチャンネル基本設定のチャンネルIDをコピーして設定してください。
+              {{ $t("admin.line.guide.loginClientId") }}
             </div>
             <img src="/images/lines/lineLoginId.png" class="p-4" />
           </div>
           <div v-if="iType == 'loginChannelSecret'">
             <div class="text-sm font-bold">
-              LINEログインチャンネルのチャンネル基本設定のチャンネルシークレットをコピーして設定してください。
+              {{ $t("admin.line.guide.loginChannelSecret") }}
             </div>
             <img src="/images/lines/lineLoginHeader.png" class="p-4" />
             <div class="bg-gray-200">
@@ -155,15 +155,14 @@
           </div>
           <div v-if="iType == 'messagingAccessToken'">
             <div class="text-sm font-bold">
-              LINE Messaging APIのMessaging
-              API設定のチャンネルアクセストークンをコピーして設定してください。
+              {{ $t("admin.line.guide.messagingAccessToken") }}
             </div>
             <img src="/images/lines/lineMessageToken.png" class="p-4" />
             <img src="/images/lines/lineMessageHeader.png" class="p-4" />
           </div>
           <div v-if="iType == 'callback'">
             <div class="text-sm font-bold">
-              この値をコピーして、LINEログインチャンネルのLINEログイン設定の「コールバックURL」に設定してください。
+              {{ $t("admin.line.guide.callback") }}
             </div>
             <img src="/images/lines/lineLoginCallback.png" class="p-4" />
           </div>
