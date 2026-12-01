@@ -26,7 +26,11 @@
         <div class="mb-2 text-sm font-bold">
           {{ $t("admin.totp.scanQrCode") }}
         </div>
-        <img :src="qrCodeDataUrl" alt="QR Code" class="mx-auto max-w-xs" />
+        <img
+          :src="qrCodeDataUrl"
+          :alt="$t('admin.totp.qrCodeAlt')"
+          class="mx-auto max-w-xs"
+        />
 
         <div class="mt-4 text-sm">
           <div class="font-bold">{{ $t("admin.totp.orEnterManually") }}</div>

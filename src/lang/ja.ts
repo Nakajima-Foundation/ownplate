@@ -950,6 +950,8 @@ const data = {
     addTitle: "商品グループ名を追加",
     addItem: "商品を追加",
     downloadMenu: "チラシをダウンロード",
+    downloadMenuFailed:
+      "チラシを作成できませんでした。解決しない場合はおもちかえり.comの運営にお問い合わせください。",
     cancel: "キャンセル",
     next: "次へ",
     verify: "認証",
@@ -1291,6 +1293,7 @@ const data = {
       copy: "URL をコピー",
       copied: "コピーしました",
       test: "テスト送信",
+      testTitle: "テスト通知",
       testResult: {
         noTargets: "通知がオンの端末がありません。",
         allSent: "{targets} 台に送信しました。",
@@ -1428,6 +1431,7 @@ const data = {
     totp: {
       setup: "二要素認証の設定",
       scanQrCode: "認証アプリでQRコードをスキャンしてください",
+      qrCodeAlt: "二要素認証の設定用QRコード",
       orEnterManually: "または手動で入力:",
       enterCode: "認証コードを入力してください",
       codePlaceholder: "6桁のコード",

@@ -955,6 +955,8 @@ const data = {
     addTitle: "Thêm tên nhóm sản phẩm",
     addItem: "Thêm sản phẩm",
     downloadMenu: "Tải xuống tờ rơi",
+    downloadMenuFailed:
+      "Không thể tạo tờ rơi. Nếu vẫn gặp lỗi, vui lòng liên hệ bộ phận hỗ trợ Omochikaeri.",
     cancel: "Hủy",
     next: "Tiếp theo",
     verify: "Xác thực",
@@ -1301,6 +1303,7 @@ const data = {
       copy: "Sao chép URL",
       copied: "Đã sao chép",
       test: "Gửi thử",
+      testTitle: "Thông báo thử",
       testResult: {
         noTargets: "Không có thiết bị nào bật thông báo.",
         allSent: "Đã gửi đến {targets} thiết bị.",
@@ -1441,6 +1444,7 @@ const data = {
     totp: {
       setup: "Cài đặt xác thực hai yếu tố",
       scanQrCode: "Vui lòng quét QR Code bằng ứng dụng xác thực",
+      qrCodeAlt: "Mã QR để thiết lập xác thực hai yếu tố",
       orEnterManually: "Hoặc nhập thủ công:",
       enterCode: "Vui lòng nhập mã xác thực",
       codePlaceholder: "Mã 6 chữ số",

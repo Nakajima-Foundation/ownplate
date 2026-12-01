@@ -947,6 +947,8 @@ const data = {
     addTitle: "เพิ่มชื่อกลุ่มสินค้า",
     addItem: "เพิ่มสินค้า",
     downloadMenu: "ดาวน์โหลดใบปลิว",
+    downloadMenuFailed:
+      "ไม่สามารถสร้างใบปลิวได้ หากยังเกิดปัญหาอยู่ กรุณาติดต่อทีมงาน Omochikaeri",
     cancel: "ยกเลิก",
     next: "ถัดไป",
     verify: "ยืนยัน",
@@ -1278,6 +1280,7 @@ const data = {
       copy: "คัดลอก URL",
       copied: "คัดลอกแล้ว",
       test: "ส่งทดสอบ",
+      testTitle: "การแจ้งเตือนทดสอบ",
       testResult: {
         noTargets: "ไม่มีอุปกรณ์ที่เปิดการแจ้งเตือน",
         allSent: "ส่งไปยัง {targets} อุปกรณ์แล้ว",
@@ -1414,6 +1417,7 @@ const data = {
     totp: {
       setup: "ตั้งค่าการยืนยันตัวตนสองขั้นตอน",
       scanQrCode: "กรุณาสแกน QR Code ด้วยแอปยืนยันตัวตน",
+      qrCodeAlt: "คิวอาร์โค้ดสำหรับตั้งค่าการยืนยันตัวตนสองขั้นตอน",
       orEnterManually: "หรือป้อนด้วยตนเอง:",
       enterCode: "กรุณาป้อนรหัสยืนยัน",
       codePlaceholder: "รหัส 6 หลัก",

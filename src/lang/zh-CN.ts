@@ -912,6 +912,8 @@ const data = {
     addTitle: "添加商品组名",
     addItem: "添加商品",
     downloadMenu: "下载传单",
+    downloadMenuFailed:
+      "无法生成传单。如果问题持续，请联系 Omochikaeri 运营团队。",
     cancel: "取消",
     next: "下一步",
     verify: "验证",
@@ -1230,6 +1232,7 @@ const data = {
       copy: "复制网址",
       copied: "已复制",
       test: "发送测试",
+      testTitle: "测试通知",
       testResult: {
         noTargets: "没有开启通知的设备。",
         allSent: "已发送到 {targets} 台设备。",
@@ -1359,6 +1362,7 @@ const data = {
     totp: {
       setup: "两步验证设置",
       scanQrCode: "请用认证 App 扫描二维码",
+      qrCodeAlt: "用于设置两步验证的二维码",
       orEnterManually: "或手动输入:",
       enterCode: "请输入验证码",
       codePlaceholder: "6 位数验证码",

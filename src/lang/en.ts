@@ -955,6 +955,8 @@ const data = {
     addTitle: "Add Group Title",
     addItem: "Add Item",
     downloadMenu: "Download menu",
+    downloadMenuFailed:
+      "Could not create the menu. If this keeps happening, please contact Omochikaeri support.",
     cancel: "Cancel",
     next: "Next",
     verify: "Verify",
@@ -1297,6 +1299,7 @@ const data = {
       copy: "Copy URL",
       copied: "Copied",
       test: "Send a test",
+      testTitle: "Test notification",
       testResult: {
         noTargets: "No devices have notifications turned on.",
         allSent: "Sent to {targets} device(s).",
@@ -1435,6 +1438,7 @@ const data = {
     totp: {
       setup: "Two-Factor Authentication Setup",
       scanQrCode: "Scan this QR code with your authenticator app",
+      qrCodeAlt: "QR code for setting up two-factor authentication",
       orEnterManually: "Or enter manually:",
       enterCode: "Enter verification code",
       codePlaceholder: "6-digit code",
