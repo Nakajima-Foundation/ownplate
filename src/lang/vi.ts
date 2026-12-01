@@ -1154,9 +1154,9 @@ const data = {
     },
     stripeRadarNotice: {
       title:
-        "Phí phát hiện gian lận của Stripe (Radar) thay đổi từ ngày 22 tháng 1 năm 2027",
-      body: "Nếu nhà hàng của bạn đã sử dụng Radar với mức phí tiêu chuẩn từ trước ngày 29 tháng 7 năm 2026, bạn sẽ bị tính phí như ¥8 cho mỗi giao dịch được kiểm tra nếu không thực hiện thay đổi. Chuyển sang Radar Lite sẽ không phát sinh phí bổ sung.",
-      link: "Chi tiết và cách chuyển đổi",
+        "Dành cho nhà hàng dùng thanh toán trực tuyến: từ ngày 22 tháng 1 năm 2027, có thể phát sinh phí thêm ¥8 cho mỗi lần thanh toán bằng thẻ",
+      body: 'Stripe thay đổi phí của Radar, tính năng chống gian lận. Nếu chọn "Radar Lite" trong cài đặt Stripe, bạn sẽ không mất thêm phí và vẫn chỉ trả phí 3,6% như trước.',
+      link: "Cách kiểm tra và chuyển đổi (tiếng Nhật)",
     },
     notes: {
       title: "Lưu ý",
