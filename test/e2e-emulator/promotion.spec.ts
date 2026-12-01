@@ -55,9 +55,9 @@ test.describe("値引きキャンペーン", () => {
   test("かごが空のとき店舗の画面にキャンペーンが出る", async ({ page }) => {
     await page.goto(SHOP_PATH);
 
-    await expect(page.getByText(/キャンペーン実施中/)).toBeVisible();
+    await expect(page.getByText(/Campaign in progress/)).toBeVisible();
     await expect(
-      page.getByText(new RegExp(`最大.*${SEED_PROMOTION_DISCOUNT}`)),
+      page.getByText(new RegExp(`Up to .*${SEED_PROMOTION_DISCOUNT}`)),
     ).toBeVisible();
   });
 

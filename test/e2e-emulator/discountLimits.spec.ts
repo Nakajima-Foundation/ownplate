@@ -24,7 +24,7 @@ import { setPromotionTermTo, setPromotionUsageRestriction } from "./shopState";
 // ほかの綴りが黙って落ちる。
 
 const SHOP_PATH = `/r/${SEED_RESTAURANT_ID}`;
-const BANNER = /キャンペーン実施中/;
+const BANNER = /Campaign in progress/;
 
 // **「無い」は画面が描けてから数える。** 読み込み中はどの札も無いので、
 // 移動した直後に数えると必ず 0 になり、何を見ても通ってしまう。
