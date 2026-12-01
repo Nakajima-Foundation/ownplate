@@ -964,6 +964,8 @@ const data = {
     addTitle: "Tambah nama grup produk",
     addItem: "Tambah produk",
     downloadMenu: "Unduh brosur",
+    downloadMenuFailed:
+      "Gagal membuat brosur. Jika masalah berlanjut, hubungi dukungan Omochikaeri.",
     cancel: "Batal",
     next: "Berikutnya",
     verify: "Verifikasi",
@@ -1309,6 +1311,7 @@ const data = {
       copy: "Salin URL",
       copied: "Tersalin",
       test: "Kirim uji coba",
+      testTitle: "Notifikasi uji coba",
       testResult: {
         noTargets: "Tidak ada perangkat dengan notifikasi aktif.",
         allSent: "Terkirim ke {targets} perangkat.",
@@ -1449,6 +1452,7 @@ const data = {
     totp: {
       setup: "Pengaturan autentikasi dua faktor",
       scanQrCode: "Silakan pindai QR Code dengan aplikasi autentikasi",
+      qrCodeAlt: "Kode QR untuk mengatur autentikasi dua faktor",
       orEnterManually: "Atau masukkan secara manual:",
       enterCode: "Silakan masukkan kode autentikasi",
       codePlaceholder: "Kode 6 digit",

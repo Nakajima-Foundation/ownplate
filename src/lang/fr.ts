@@ -968,6 +968,8 @@ const data = {
     addTitle: "Add Group Title",
     addItem: "Add Item",
     downloadMenu: "Download menu",
+    downloadMenuFailed:
+      "Impossible de créer le menu. Si le problème persiste, contactez le support d'Omochikaeri.",
     cancel: "Cancel",
     next: "Next",
     verify: "Vérifier",
@@ -1319,6 +1321,7 @@ const data = {
       copy: "Copier l'URL",
       copied: "Copié",
       test: "Envoyer un test",
+      testTitle: "Notification de test",
       testResult: {
         noTargets: "Aucun appareil n'a les notifications activées.",
         allSent: "Envoyé à {targets} appareil(s).",
@@ -1461,6 +1464,7 @@ const data = {
       setup: "Configuration de l'authentification à deux facteurs",
       scanQrCode:
         "Scannez ce code QR avec votre application d'authentification",
+      qrCodeAlt: "QR code pour configurer l'authentification à deux facteurs",
       orEnterManually: "Ou saisissez manuellement :",
       enterCode: "Saisissez le code de vérification",
       codePlaceholder: "Code à 6 chiffres",

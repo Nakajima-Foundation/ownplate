@@ -17,6 +17,7 @@
 
 <script lang="ts">
 import { defineComponent, ref, computed, PropType } from "vue";
+import { useI18n } from "vue-i18n";
 import type { MenuData } from "@/models/menu";
 
 import * as pdf from "@/lib/pdf/pdf";
@@ -37,6 +38,7 @@ export default defineComponent({
   },
 
   setup(props) {
+    const { t } = useI18n({ useScope: "global" });
     const downloadSubmitting = ref(false);
     const shopInfo = computed(() => {
       return props.shopInfo;
@@ -55,7 +57,7 @@ export default defineComponent({
           url,
         );
       } catch (__e) {
-        alert("sorry error. ask omochikaeri administrator.");
+        alert(t("button.downloadMenuFailed"));
       } finally {
         downloadSubmitting.value = false;
       }

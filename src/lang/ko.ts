@@ -946,6 +946,8 @@ const data = {
     addTitle: "상품 그룹명 추가",
     addItem: "상품 추가",
     downloadMenu: "전단지 다운로드",
+    downloadMenuFailed:
+      "전단지를 만들지 못했습니다. 문제가 계속되면 Omochikaeri 운영팀에 문의해 주세요.",
     cancel: "취소",
     next: "다음",
     verify: "인증",
@@ -1279,6 +1281,7 @@ const data = {
       copy: "URL 복사",
       copied: "복사했습니다",
       test: "테스트 전송",
+      testTitle: "테스트 알림",
       testResult: {
         noTargets: "알림이 켜진 기기가 없습니다.",
         allSent: "{targets}대에 전송했습니다.",
@@ -1413,6 +1416,7 @@ const data = {
     totp: {
       setup: "2단계 인증 설정",
       scanQrCode: "인증 앱으로 QR 코드를 스캔해 주세요",
+      qrCodeAlt: "2단계 인증 설정용 QR 코드",
       orEnterManually: "또는 수동으로 입력:",
       enterCode: "인증 코드를 입력해 주세요",
       codePlaceholder: "6자리 코드",

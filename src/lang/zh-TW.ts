@@ -912,6 +912,8 @@ const data = {
     addTitle: "新增商品組名",
     addItem: "新增商品",
     downloadMenu: "下載傳單",
+    downloadMenuFailed:
+      "無法產生傳單。如果問題持續，請聯絡 Omochikaeri 營運團隊。",
     cancel: "取消",
     next: "下一步",
     verify: "驗證",
@@ -1230,6 +1232,7 @@ const data = {
       copy: "複製網址",
       copied: "已複製",
       test: "傳送測試",
+      testTitle: "測試通知",
       testResult: {
         noTargets: "沒有開啟通知的裝置。",
         allSent: "已傳送到 {targets} 台裝置。",
@@ -1359,6 +1362,7 @@ const data = {
     totp: {
       setup: "兩步驗證設定",
       scanQrCode: "請用認證 App 掃描二維碼",
+      qrCodeAlt: "用於設定兩步驗證的 QR 碼",
       orEnterManually: "或手動輸入:",
       enterCode: "請輸入驗證碼",
       codePlaceholder: "6 位數驗證碼",

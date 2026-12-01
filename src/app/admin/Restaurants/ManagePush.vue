@@ -455,7 +455,7 @@ export default defineComponent({
       try {
         const { data } = await sendTestWebPush({
           restaurantId: restaurantId.value,
-          title: "テスト通知",
+          title: t("admin.push.testTitle"),
           body: props.shopInfo.restaurantName,
         });
         testResult.value = describeTestResult(data.sent, data.targets);
