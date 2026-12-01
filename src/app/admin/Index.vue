@@ -12,6 +12,26 @@
       </div>
     </div>
 
+    <!-- Stripe Radar pricing change (remove after 2027-01-22) -->
+    <div
+      v-if="isOwner && showStripeRadarNotice"
+      class="mx-6 mt-4 rounded-lg bg-red-700/10 p-4"
+    >
+      <div class="text-sm font-bold text-red-700">
+        {{ $t("admin.stripeRadarNotice.title") }}
+      </div>
+      <div class="mt-1 text-sm text-red-700">
+        {{ $t("admin.stripeRadarNotice.body") }}
+      </div>
+      <div class="mt-1 text-sm">
+        <router-link
+          to="/admin/docs/articles/article261201_stripe_radar/"
+          class="text-red-700 underline"
+          >{{ $t("admin.stripeRadarNotice.link") }}</router-link
+        >
+      </div>
+    </div>
+
     <!-- Partnets -->
     <Partners :shopOwner="shopOwner" v-if="shopOwner" />
 
@@ -680,6 +700,8 @@ export default defineComponent({
     return {
       userStore,
       webPushConfigured: isWebPushConfigured(),
+      // Stripe Radar pricing change notice. Remove after 2027-01-22.
+      showStripeRadarNotice: new Date() < new Date("2027-01-23T00:00:00+09:00"),
       // ref
       readyToDisplay,
       restaurantItems,

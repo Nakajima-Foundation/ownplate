@@ -1039,6 +1039,11 @@ const data = {
       title: "電話通知已於 2026年11月30日 結束",
       body: "今後請使用推播通知。在各店鋪訂單頁面點擊鈴鐺圖示開啟「通知設定」，即可登記接收通知的裝置。",
     },
+    stripeRadarNotice: {
+      title: "Stripe 詐欺偵測（Radar）的費用將於 2027年1月22日 起變更",
+      body: "自 2026年7月29日 之前就以標準費用使用 Radar 的店鋪，如不採取任何操作，每筆經審查的交易將收取 ¥8 等費用。切換到 Radar Lite 則不會產生額外費用。",
+      link: "查看詳細說明和切換方法",
+    },
     notes: {
       title: "注意",
       userRestaurantsTitle: "關於客戶用店鋪列表",

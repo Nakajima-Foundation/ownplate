@@ -1089,6 +1089,12 @@ const data = {
       title: "Phone call notifications ended on November 30, 2026",
       body: 'Please use push notifications instead. Open "Notification Settings" from the bell icon on each restaurant\'s order page to register the devices that receive notifications.',
     },
+    stripeRadarNotice: {
+      title:
+        "Stripe fraud detection (Radar) pricing changes on January 22, 2027",
+      body: "If your restaurant has used Radar at standard pricing since before July 29, 2026, you will be charged a fee such as ¥8 per screened transaction unless you take action. Switching to Radar Lite adds no extra fee.",
+      link: "Details and how to switch",
+    },
     notes: {
       title: "Notes",
       userRestaurantsTitle: "About Restaurants List for User",

@@ -1108,6 +1108,12 @@ const data = {
         "Les notifications par appel téléphonique ont pris fin le 30 novembre 2026",
       body: "Veuillez utiliser les notifications push. Ouvrez « Paramètres de notification » depuis l'icône de cloche sur la page des commandes de chaque restaurant pour enregistrer les appareils qui recevront les notifications.",
     },
+    stripeRadarNotice: {
+      title:
+        "La tarification de la détection de fraude de Stripe (Radar) change le 22 janvier 2027",
+      body: "Si votre restaurant utilise Radar au tarif standard depuis avant le 29 juillet 2026, des frais (par exemple ¥8 par transaction examinée) s'appliqueront sauf si vous agissez. Passer à Radar Lite n'entraîne aucun frais supplémentaire.",
+      link: "Détails et procédure de changement",
+    },
     notes: {
       title: "À noter",
       userRestaurantsTitle: "About Restaurants List for User",

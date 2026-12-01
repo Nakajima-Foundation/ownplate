@@ -1091,6 +1091,12 @@ const data = {
         "Thông báo qua cuộc gọi điện thoại đã kết thúc vào ngày 30 tháng 11 năm 2026",
       body: 'Vui lòng sử dụng thông báo đẩy. Mở "Cài đặt thông báo" từ biểu tượng chuông trên trang đơn hàng của từng nhà hàng để đăng ký thiết bị nhận thông báo.',
     },
+    stripeRadarNotice: {
+      title:
+        "Phí phát hiện gian lận của Stripe (Radar) thay đổi từ ngày 22 tháng 1 năm 2027",
+      body: "Nếu nhà hàng của bạn đã sử dụng Radar với mức phí tiêu chuẩn từ trước ngày 29 tháng 7 năm 2026, bạn sẽ bị tính phí như ¥8 cho mỗi giao dịch được kiểm tra nếu không thực hiện thay đổi. Chuyển sang Radar Lite sẽ không phát sinh phí bổ sung.",
+      link: "Chi tiết và cách chuyển đổi",
+    },
     notes: {
       title: "Lưu ý",
       userRestaurantsTitle: "Về danh sách nhà hàng dành cho khách hàng",
