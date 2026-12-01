@@ -685,6 +685,13 @@ const data = {
     clickHereToSignup: "Click here to sign up for free",
   },
   promotion: {
+    discountOff: "{amount} de remise",
+    discountUpTo: "Jusqu'à {amount} de remise",
+    ongoing: "Campagne en cours !",
+    purchaseOver: "Achats de {amount} ou plus (TTC)",
+    remainingForDiscount: "Encore {remaining} pour obtenir {discount}",
+    withOnlinePayment: "Avec « Place Order - Pay Now »",
+    withOnsitePayment: "Avec « Place Order - Pay Later »",
     heading: "Ongoing Campaigns",
     period: "Period:",
     terms: "Terms of Use:",
@@ -1069,6 +1076,58 @@ const data = {
     },
     yes: "Yes",
     yesOnce: "Yes(once)",
+    partnerSupportContact: "Contacter le support",
+    fiveSteps: {
+      title: "5 étapes pour publier votre restaurant",
+      step1: "1. Choisissez un moyen de paiement.",
+      step1Link: "Configurer les moyens de paiement ici.",
+      step2: "2. Ajoutez un restaurant et saisissez ses informations.",
+      step2Link: "Ajouter un restaurant ici.",
+      step3: "3. Enregistrez au moins deux articles au menu.",
+      step3Link: "Ajoutez des articles depuis « Menu » ici.",
+      step4: "4. Passez le restaurant en « Public ».",
+      step4Link: "Passez-le en public depuis « Edit Info ».",
+      step5: "5. Demandez le référencement dans la liste. (Facultatif)",
+    },
+    docs: {
+      manualsTitle: "Manuels",
+      opensPdfInNewTab:
+        "(Les PDF s'ouvrent dans un nouvel onglet. En japonais uniquement)",
+      manualDescription:
+        "Manuel de la mise en route aux réglages et à l'utilisation de base",
+      deliveryManualDescription:
+        "Manuel de la fonction de livraison par vos soins",
+      printerManualDescription:
+        "Manuel de l'impression avec les imprimantes de cuisine Star Micronics",
+      tipsDescription: "Informations utiles pour gérer la vente à emporter",
+      featuresTitle: "Présentation des fonctions (en japonais)",
+      featureList: "Liste des fonctions",
+      usefulLinksTitle: "Liens utiles",
+      news: "Mises à jour",
+      newsDescription:
+        "Les mises à jour d'Omochikaeri. Consultez-les pour les fonctions ajoutées ou modifiées.",
+      noteDescription:
+        "Articles occasionnels sur les nouvelles fonctions, leur utilisation et des présentations de restaurants.",
+      contact: "Nous contacter",
+      contactDescription:
+        "Pour vos questions et demandes sur l'utilisation d'Omochikaeri. Pour une question sur une commande à emporter ou en livraison, contactez directement le restaurant.",
+      faq: "Questions fréquentes",
+      articles: {
+        lineOfficialAccount: "Relier Omochikaeri à votre compte officiel LINE",
+        lunchAndDinner: "Basculer entre déjeuner et dîner",
+        outOfStock: "Épuisé / épuisé aujourd'hui",
+        leadTimeManagement:
+          "Guide des horaires et du temps de préparation : pour tous les modèles, des bentos à la restauration collective",
+        configurationsOfDishes:
+          "Bien utiliser les réglages des articles : options, déjeuner/dîner, jours et heures exclus",
+        stripePayouts:
+          "Vérifier et régler le calendrier des virements des paiements en ligne (Stripe)",
+        discounts: "Remises",
+        totp2fa: "Guide de l'authentification à deux facteurs (TOTP 2FA)",
+        stripeRadar:
+          "Changement des frais de détection de fraude Stripe (Radar)",
+      },
+    },
     no: "No",
     promotion: {
       amount: "Amount",
@@ -1524,6 +1583,16 @@ const data = {
       messagingAccessToken: "Messaging API: Channel Access Token",
       callbackUrl: "LINE Login: callback URL",
       showBelow: "it's at the bottom of the settings",
+      guide: {
+        loginClientId:
+          "Copiez l'identifiant de canal (Channel ID) depuis les paramètres de base de votre canal LINE Login et saisissez-le ici.",
+        loginChannelSecret:
+          "Copiez le secret du canal (Channel secret) depuis les paramètres de base de votre canal LINE Login et saisissez-le ici.",
+        messagingAccessToken:
+          "Copiez le jeton d'accès du canal (Channel access token) depuis les paramètres Messaging API de votre canal LINE Messaging API et saisissez-le ici.",
+        callback:
+          "Copiez cette valeur et indiquez-la comme « Callback URL » dans les paramètres LINE Login de votre canal LINE Login.",
+      },
       enabled: "Enabled",
       callbackURLCopyToLine: "Copy this value and set it on the LINE side.",
     },

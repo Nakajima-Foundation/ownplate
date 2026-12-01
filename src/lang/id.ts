@@ -682,6 +682,13 @@ const data = {
     clickHereToSignup: "Pendaftaran buka gratis di sini",
   },
   promotion: {
+    discountOff: "Diskon {amount}",
+    discountUpTo: "Diskon hingga {amount}",
+    ongoing: "Kampanye sedang berlangsung!",
+    purchaseOver: "Pembelian {amount} atau lebih (termasuk pajak)",
+    remainingForDiscount: "Belanja {remaining} lagi untuk mendapat {discount}",
+    withOnlinePayment: 'Dengan "Pesan dengan pembayaran online"',
+    withOnsitePayment: 'Dengan "Pesan dengan bayar saat penerimaan"',
     heading: "Kampanye yang sedang berjalan",
     period: "Periode pelaksanaan: ",
     terms: "Syarat penggunaan: ",
@@ -1060,6 +1067,57 @@ const data = {
     },
     yes: "Ada",
     yesOnce: "Ada (1 kali)",
+    partnerSupportContact: "Hubungi dukungan",
+    fiveSteps: {
+      title: "5 langkah untuk menerbitkan restoran",
+      step1: "1. Pilih metode pembayaran.",
+      step1Link: "Atur metode pembayaran di sini.",
+      step2: "2. Tambahkan restoran dan isi informasinya.",
+      step2Link: "Tambahkan restoran di sini.",
+      step3: "3. Daftarkan minimal dua menu.",
+      step3Link: 'Tambahkan menu dari "Menu" di sini.',
+      step4: '4. Ubah restoran menjadi "Publik".',
+      step4Link: 'Ubah menjadi publik dari "Ubah informasi toko".',
+      step5: "5. Ajukan pencantuman di daftar. (Opsional)",
+    },
+    docs: {
+      manualsTitle: "Daftar panduan",
+      opensPdfInNewTab: "(File PDF terbuka di tab baru. Hanya bahasa Jepang)",
+      manualDescription:
+        "Panduan dari mulai menggunakan hingga pengaturan dan penggunaan dasar",
+      deliveryManualDescription: "Panduan fitur pengantaran oleh toko sendiri",
+      printerManualDescription:
+        "Panduan mencetak dengan printer dapur Star Micronics",
+      tipsDescription:
+        "Kumpulan informasi berguna untuk menjalankan layanan bawa pulang",
+      featuresTitle: "Pengenalan fitur (bahasa Jepang)",
+      featureList: "Daftar fitur",
+      usefulLinksTitle: "Tautan berguna",
+      news: "Daftar pembaruan",
+      newsDescription:
+        "Informasi pembaruan Omochikaeri. Periksa di sini untuk fitur yang ditambahkan atau diubah.",
+      noteDescription:
+        "Artikel tidak berkala tentang fitur baru, cara memakainya, dan perkenalan toko.",
+      contact: "Hubungi kami",
+      contactDescription:
+        "Tempat bertanya dan menyampaikan permintaan tentang penggunaan Omochikaeri. Untuk pertanyaan tentang pesanan bawa pulang atau pengantaran, hubungi toko secara langsung.",
+      faq: "Pertanyaan umum",
+      articles: {
+        lineOfficialAccount:
+          "Cara menghubungkan Omochikaeri dengan akun resmi LINE toko",
+        lunchAndDinner: "Beralih antara makan siang dan makan malam",
+        outOfStock: "Habis / habis hari ini",
+        leadTimeManagement:
+          "Panduan jam buka dan waktu persiapan: untuk berbagai model bisnis, dari bento hingga katering",
+        configurationsOfDishes:
+          "Memaksimalkan pengaturan produk: opsi, makan siang/malam, hari dan jam dikecualikan",
+        stripePayouts:
+          "Memeriksa dan mengatur jadwal pencairan pembayaran online (Stripe)",
+        discounts: "Fitur diskon",
+        totp2fa: "Panduan autentikasi dua faktor (TOTP 2FA)",
+        stripeRadar: "Perubahan biaya deteksi penipuan Stripe (Radar)",
+      },
+    },
     no: "Tidak ada",
     promotion: {
       amount: "Jumlah",
@@ -1506,6 +1564,16 @@ const data = {
       messagingAccessToken: "Messaging API: Channel Access Token",
       callbackUrl: "LINE Login: Callback URL",
       showBelow: "Berada di bagian bawah pengaturan",
+      guide: {
+        loginClientId:
+          "Salin Channel ID dari Basic settings channel LINE Login Anda, lalu masukkan di sini.",
+        loginChannelSecret:
+          "Salin Channel secret dari Basic settings channel LINE Login Anda, lalu masukkan di sini.",
+        messagingAccessToken:
+          "Salin Channel access token dari pengaturan Messaging API channel LINE Messaging API Anda, lalu masukkan di sini.",
+        callback:
+          'Salin nilai ini dan atur sebagai "Callback URL" di pengaturan LINE Login pada channel LINE Login Anda.',
+      },
       enabled: "Aktifkan",
       callbackURLCopyToLine: "Silakan salin nilai ini dan atur di sisi LINE.",
     },

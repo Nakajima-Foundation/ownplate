@@ -57,7 +57,7 @@
           {{ $t("admin.promotion.activation") }}:
         </div>
         <div class="ml-1">
-          {{ promotion.enable ? "あり" : "なし" }}
+          {{ $t(promotion.enable ? "admin.yes" : "admin.no") }}
         </div>
       </div>
 
@@ -83,7 +83,7 @@
           {{ $t("admin.promotion.period") }}:
         </div>
         <div class="ml-1">
-          {{ promotion.hasTerm ? "あり" : "なし" }}
+          {{ $t(promotion.hasTerm ? "admin.yes" : "admin.no") }}
           {{
             promotion.hasTerm
               ? moment(promotion.termFrom).format("YYYY/MM/DD HH:mm") +
@@ -108,7 +108,7 @@
           {{ $t("admin.promotion.limitation") }}:
         </div>
         <div class="ml-1">
-          {{ promotion.usageRestrictions ? "あり(1回)" : "なし" }}
+          {{ $t(promotion.usageRestrictions ? "admin.yesOnce" : "admin.no") }}
         </div>
       </div>
 
@@ -118,9 +118,8 @@
         </div>
         <div class="ml-1">
           <template v-if="promotion.discountMethod === 'amount'"
-            >{{ $t("admin.promotion.amount") }}/{{
-              promotion.discountValue
-            }}円</template
+            >{{ $t("admin.promotion.amount") }}/{{ promotion.discountValue
+            }}{{ $t("admin.promotion.yen") }}</template
           >
           <template v-if="promotion.discountMethod === 'ratio'"
             >{{ $t("admin.promotion.ratio") }}/{{

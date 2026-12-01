@@ -1,10 +1,10 @@
 <template>
   <span>
     <template v-if="promotion.paymentRestrictions === 'stripe'">
-      「オンライン支払いで注文」で
+      {{ $t("promotion.withOnlinePayment") }}
     </template>
     <template v-if="promotion.paymentRestrictions === 'instore'">
-      「受け取り払いで注文」で
+      {{ $t("promotion.withOnsitePayment") }}
     </template>
   </span>
 </template>

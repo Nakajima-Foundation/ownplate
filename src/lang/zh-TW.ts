@@ -649,6 +649,13 @@ const data = {
     clickHereToSignup: "免費入駐註冊請點此處",
   },
   promotion: {
+    discountOff: "折抵{amount}",
+    discountUpTo: "最多折抵{amount}",
+    ongoing: "活動進行中！",
+    purchaseOver: "購買滿{amount}（含稅）",
+    remainingForDiscount: "再買{remaining}即可{discount}",
+    withOnlinePayment: "以「線上支付下單」結算時",
+    withOnsitePayment: "以「現場支付下單」購買時",
     heading: "進行中的活動",
     period: "活動期間：",
     terms: "使用條件：",
@@ -1001,6 +1008,52 @@ const data = {
     },
     yes: "有",
     yesOnce: "有 (1 次)",
+    partnerSupportContact: "支援諮詢",
+    fiveSteps: {
+      title: "公開店鋪的5個步驟",
+      step1: "1. 請選擇付款方式。",
+      step1Link: "在此設定付款方式。",
+      step2: "2. 請新增餐廳並填寫店鋪資訊。",
+      step2Link: "在此新增餐廳。",
+      step3: "3. 請登錄至少兩道餐點。",
+      step3Link: "在此從「選單」新增餐點。",
+      step4: "4. 請將店鋪設為「公開」。",
+      step4Link: "可在「修改店鋪資訊」中設為公開。",
+      step5: "5. 請申請刊登於列表。(選填)",
+    },
+    docs: {
+      manualsTitle: "說明書一覽",
+      opensPdfInNewTab: "(PDF 檔案將在新分頁中開啟。僅提供日文)",
+      manualDescription: "從開始使用到基本設定與用法的說明書",
+      deliveryManualDescription: "自營外送功能的說明書",
+      printerManualDescription:
+        "使用 Star Micronics 廚房印表機列印功能的說明書",
+      tipsDescription: "彙整了對外帶經營有幫助的資訊",
+      featuresTitle: "功能介紹（日文）",
+      featureList: "功能一覽",
+      usefulLinksTitle: "實用連結",
+      news: "更新一覽",
+      newsDescription: "Omochikaeri 的更新資訊。功能的新增或變更請在此查看。",
+      noteDescription:
+        "不定期介紹 Omochikaeri 新增功能的說明、使用方法以及店鋪介紹等。",
+      contact: "聯絡我們",
+      contactDescription:
+        "關於使用 Omochikaeri 的疑問與需求的諮詢窗口。關於外帶/外送訂單的問題，請直接聯絡各店鋪",
+      faq: "常見問題",
+      articles: {
+        lineOfficialAccount: "Omochikaeri 與餐廳 LINE 官方帳號的串接方法",
+        lunchAndDinner: "午餐/晚餐切換",
+        outOfStock: "關於售完/今日售完",
+        leadTimeManagement:
+          "營業時間、備餐時間等設定指南：從便當到團膳，適用多種經營模式",
+        configurationsOfDishes:
+          "商品設定的使用方法：選項、午餐/晚餐切換、停售日期/時間",
+        stripePayouts: "使用線上付款（Stripe）時撥款排程的確認與設定方法",
+        discounts: "折扣功能",
+        totp2fa: "兩步驟驗證（TOTP 2FA）使用者指南",
+        stripeRadar: "關於 Stripe 詐欺偵測（Radar）費用變更",
+      },
+    },
     no: "無",
     promotion: {
       amount: "金額",
@@ -1412,6 +1465,15 @@ const data = {
       messagingAccessToken: "Messaging API: 頻道訪問令牌",
       callbackUrl: "LINE 登入: 回撥 URL",
       showBelow: "在設定的下方",
+      guide: {
+        loginClientId: "請複製 LINE 登入頻道基本設定中的頻道 ID 並在此設定。",
+        loginChannelSecret:
+          "請複製 LINE 登入頻道基本設定中的頻道密鑰並在此設定。",
+        messagingAccessToken:
+          "請複製 LINE Messaging API 的 Messaging API 設定中的頻道存取權杖並在此設定。",
+        callback:
+          "請複製此值，並將其設定為 LINE 登入頻道 LINE 登入設定中的「回呼 URL」。",
+      },
       enabled: "啟用",
       callbackURLCopyToLine: "請複製此值並設定到 LINE。",
     },

@@ -676,6 +676,13 @@ const data = {
     clickHereToSignup: "Click here to sign up for free",
   },
   promotion: {
+    discountOff: "{amount} off",
+    discountUpTo: "Up to {amount} off",
+    ongoing: "Campaign in progress!",
+    purchaseOver: "Purchases of {amount} or more (tax incl.)",
+    remainingForDiscount: "Spend {remaining} more to get {discount}",
+    withOnlinePayment: 'With "Place Order - Pay Now"',
+    withOnsitePayment: 'With "Place Order - Pay Later"',
     heading: "Ongoing Campaigns",
     period: "Period:",
     terms: "Terms of Use:",
@@ -1051,6 +1058,57 @@ const data = {
     },
     yes: "Yes",
     yesOnce: "Yes(once)",
+    partnerSupportContact: "Support inquiry",
+    fiveSteps: {
+      title: "5 steps to publish your restaurant",
+      step1: "1. Select a payment method.",
+      step1Link: "Set up payment methods here.",
+      step2: "2. Add a restaurant and enter its information.",
+      step2Link: "Add a restaurant here.",
+      step3: "3. Register at least two menu items.",
+      step3Link: 'Add menu items from "Menu" here.',
+      step4: '4. Set the restaurant to "Public".',
+      step4Link: 'Change it to public from "Edit Info".',
+      step5: "5. Apply to be listed. (Optional)",
+    },
+    docs: {
+      manualsTitle: "Manuals",
+      opensPdfInNewTab: "(PDF files open in a new tab. Japanese only)",
+      manualDescription:
+        "A guide from getting started to basic settings and usage",
+      deliveryManualDescription:
+        "A guide to the delivery feature for your own deliveries",
+      printerManualDescription:
+        "A guide to printing with Star Micronics kitchen printers",
+      tipsDescription: "Useful information for running takeout",
+      featuresTitle: "Feature guides (in Japanese)",
+      featureList: "Feature list",
+      usefulLinksTitle: "Useful links",
+      news: "Updates",
+      newsDescription:
+        "Updates to Omochikaeri. Check here for new and changed features.",
+      noteDescription:
+        "Occasional articles on new features, how to use them, and restaurant stories.",
+      contact: "Contact us",
+      contactDescription:
+        "For questions and requests about using Omochikaeri. For questions about a takeout or delivery order, please contact the restaurant directly.",
+      faq: "FAQ",
+      articles: {
+        lineOfficialAccount:
+          "Connecting Omochikaeri with your LINE Official Account",
+        lunchAndDinner: "Switching between lunch and dinner",
+        outOfStock: "Sold out / sold out today",
+        leadTimeManagement:
+          "Setting business hours and preparation time: for every business model, from boxed lunches to catering",
+        configurationsOfDishes:
+          "Making the most of item settings: options, lunch/dinner switching, excluded days and times",
+        stripePayouts:
+          "Checking and setting the payout schedule for online payments (Stripe)",
+        discounts: "Discounts",
+        totp2fa: "Two-factor authentication (TOTP 2FA) user guide",
+        stripeRadar: "Changes to Stripe fraud detection (Radar) fees",
+      },
+    },
     no: "No",
     promotion: {
       amount: "Amount",
@@ -1495,6 +1553,16 @@ const data = {
       messagingAccessToken: "Messaging API: Channel Access Token",
       callbackUrl: "LINE Login: callback URL",
       showBelow: "it's at the bottom of the settings",
+      guide: {
+        loginClientId:
+          "Copy the Channel ID from the Basic settings of your LINE Login channel and enter it here.",
+        loginChannelSecret:
+          "Copy the Channel secret from the Basic settings of your LINE Login channel and enter it here.",
+        messagingAccessToken:
+          "Copy the Channel access token from the Messaging API settings of your LINE Messaging API channel and enter it here.",
+        callback:
+          'Copy this value and set it as the "Callback URL" in the LINE Login settings of your LINE Login channel.',
+      },
       enabled: "Enabled",
       callbackURLCopyToLine: "Copy this value and set it on the LINE side.",
     },

@@ -20,7 +20,8 @@ i
             index === 0 ? 'text-red-700' : 'text-op-teal'
           }`"
         >
-          {{ $d(day.date, "short") }} {{ index === 0 ? "本日" : "" }} -
+          {{ $d(day.date, "short") }}
+          {{ index === 0 ? $t("date.today") : "" }} -
           {{ orderCounter[dateKeyOf(day.date)] }}
         </span>
       </router-link>

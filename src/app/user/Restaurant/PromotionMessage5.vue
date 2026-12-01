@@ -1,12 +1,18 @@
 <template>
   <div>
     <template v-if="promotion.discountMethod === 'amount'">
-      最大{{ $n(promotion.discountValue, "currency") }}値引き
+      {{
+        $t("promotion.discountUpTo", {
+          amount: $n(promotion.discountValue, "currency"),
+        })
+      }}
     </template>
     <template v-if="promotion.discountMethod === 'ratio'">
-      最大{{ promotion.discountValue }}% 値引き
+      {{
+        $t("promotion.discountUpTo", { amount: `${promotion.discountValue}%` })
+      }}
     </template>
-    <span class="-ml-1 text-sm"> キャンペーン実施中！ </span>
+    <span class="-ml-1 text-sm"> {{ $t("promotion.ongoing") }} </span>
   </div>
 </template>
 

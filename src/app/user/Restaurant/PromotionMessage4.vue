@@ -1,6 +1,10 @@
 <template>
   <span>
-    {{ $n(promotion.discountThreshold, "currency") }}(税込)以上のご購入
+    {{
+      $t("promotion.purchaseOver", {
+        amount: $n(promotion.discountThreshold, "currency"),
+      })
+    }}
   </span>
 </template>
 

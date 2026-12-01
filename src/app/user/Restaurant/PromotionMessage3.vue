@@ -1,24 +1,39 @@
 <template>
-  <div>
-    あと<span class="text-green-600">
-      {{ $n(promotion.discountThreshold - totalPrice.total, "currency") }}
-    </span>
-    購入すると
-    <template v-if="promotion.discountMethod === 'amount'">
-      {{ $n(promotion.discountValue, "currency") }}値引き
+  <I18nT keypath="promotion.remainingForDiscount" tag="div">
+    <template #remaining>
+      <span class="text-green-600">
+        {{ $n(promotion.discountThreshold - totalPrice.total, "currency") }}
+      </span>
     </template>
-    <template v-if="promotion.discountMethod === 'ratio'">
-      {{ promotion.discountValue }}% 値引き
+    <template #discount>
+      <template v-if="promotion.discountMethod === 'amount'">
+        {{
+          $t("promotion.discountOff", {
+            amount: $n(promotion.discountValue, "currency"),
+          })
+        }}
+      </template>
+      <template v-if="promotion.discountMethod === 'ratio'">
+        {{
+          $t("promotion.discountOff", {
+            amount: `${promotion.discountValue}%`,
+          })
+        }}
+      </template>
     </template>
-  </div>
+  </I18nT>
 </template>
 
 <script lang="ts">
 import { defineComponent, PropType } from "vue";
+import { I18nT } from "vue-i18n";
 import type { CartTotalPrice } from "@/models/cartType";
 import type Promotion from "@/models/promotion";
 
 export default defineComponent({
+  components: {
+    I18nT,
+  },
   props: {
     promotion: {
       type: Object as PropType<Promotion>,

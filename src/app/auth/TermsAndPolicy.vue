@@ -1,50 +1,32 @@
 <template>
-  <div>
-    <div v-if="!isLocaleJapan">
-      <span>By submitting this form, you agree to the</span>
+  <I18nT keypath="auth.signupTerms.message" tag="div">
+    <template #terms>
       <router-link :to="termsPath" target="_blank">
-        <span class="text-op-teal">Terms of Service</span>
+        <span class="text-op-teal">{{ $t("auth.signupTerms.terms") }}</span>
       </router-link>
-      <span>and</span>
+    </template>
+    <template #privacy>
       <router-link :to="policyPath" target="_blank">
-        <span class="text-op-teal">Privacy Policy</span>
+        <span class="text-op-teal">{{ $t("auth.signupTerms.privacy") }}</span>
       </router-link>
-      <span>.</span>
-    </div>
-
-    <div v-else>
-      <span>送信することで、</span>
-      <router-link :to="termsPath" target="_blank">
-        <span class="text-op-teal">利用規約</span>
-      </router-link>
-      <span>と</span>
-      <router-link :to="policyPath" target="_blank">
-        <span class="text-op-teal">プライバシーポリシー</span>
-      </router-link>
-      <span>に同意したものとみなされます。</span>
-    </div>
-  </div>
+    </template>
+  </I18nT>
 </template>
 
 <script lang="ts">
-import { defineComponent, computed } from "vue";
-
-import { useIsLocaleJapan } from "@/utils/utils";
+import { defineComponent } from "vue";
+import { I18nT } from "vue-i18n";
 
 export default defineComponent({
+  components: {
+    I18nT,
+  },
   setup() {
-    const isLocaleJapan = useIsLocaleJapan();
-
-    const termsPath = computed(() => {
-      return "/terms/user";
-    });
-    const policyPath = computed(() => {
-      return "/privacy";
-    });
+    const termsPath = "/terms/user";
+    const policyPath = "/privacy";
     return {
       termsPath,
       policyPath,
-      isLocaleJapan,
     };
   },
 });
