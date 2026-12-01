@@ -1161,9 +1161,9 @@ const data = {
     },
     stripeRadarNotice: {
       title:
-        "Harga deteksi penipuan Stripe (Radar) berubah pada 22 Januari 2027",
-      body: "Jika restoran Anda telah menggunakan Radar dengan harga standar sejak sebelum 29 Juli 2026, akan dikenakan biaya seperti ¥8 per transaksi yang diperiksa kecuali Anda mengambil tindakan. Beralih ke Radar Lite tidak dikenakan biaya tambahan.",
-      link: "Detail dan cara beralih",
+        "Untuk restoran yang memakai pembayaran online: mulai 22 Januari 2027, mungkin ada biaya tambahan ¥8 per pembayaran kartu",
+      body: 'Stripe mengubah harga Radar, fitur pencegah penipuannya. Jika Anda memilih "Radar Lite" di pengaturan Stripe, tidak ada biaya tambahan dan biayanya tetap hanya 3,6% seperti sebelumnya.',
+      link: "Cara memeriksa dan beralih (bahasa Jepang)",
     },
     notes: {
       title: "Perhatian",
