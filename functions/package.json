@@ -25,7 +25,8 @@
   },
   "main": "lib/index.js",
   "resolutions": {
-    "minimatch": "^10.2.6"
+    "minimatch": "^11.0.10",
+    "**/rimraf/glob": "^14.0.6"
   },
   "dependencies": {
     "@aws-sdk/client-sns": "^3.1181.0",

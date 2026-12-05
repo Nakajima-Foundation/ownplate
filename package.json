@@ -92,5 +92,9 @@
     "vue-eslint-parser": "^10.5.1",
     "vue-tsc": "3.4.0",
     "yaml-eslint-parser": "^2.1.0"
+  },
+  "resolutions": {
+    "**/@intlify/eslint-plugin-vue-i18n/glob": "^14.0.6",
+    "**/@typescript-eslint/typescript-estree/minimatch": "^11.0.10"
   }
 }
