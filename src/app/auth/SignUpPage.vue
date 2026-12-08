@@ -25,7 +25,7 @@
           <div class="text-sm font-bold">
             {{ $t("admin.email") }}
           </div>
-          <div class="mt-1 text-xs text-black/60">
+          <div class="mt-1 text-xs font-bold text-black">
             {{ $t("admin.emailNotice") }}
           </div>
 
