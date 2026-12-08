@@ -1203,6 +1203,8 @@ const data = {
     confirmPassword: "Confirm Password",
     name: "First & Last Name",
     emailPlaceHolder: "Enter email here",
+    emailNotice:
+      "Please register with an email address your store will keep using. If the person in charge changes and that address can no longer be used, you will not be able to sign in or reset your password.",
     passwordPlaceHolder: "Enter password here",
     confirmPasswordPlaceHolder: "Enter same password here",
     enterName: "Enter name here",

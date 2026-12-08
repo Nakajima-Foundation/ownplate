@@ -1178,6 +1178,8 @@ const data = {
     confirmPassword: "パスワード(再入力)",
     name: "氏名",
     emailPlaceHolder: "メールアドレスを入力して下さい",
+    emailNotice:
+      "お店で使い続けるメールアドレスで登録してください。担当の方が替わってそのメールアドレスを使えなくなると、ログインもパスワードの再設定もできなくなります。",
     passwordPlaceHolder: "パスワードを入力して下さい",
     confirmPasswordPlaceHolder: "同じパスワードを入力して下さい",
     enterName: "氏名を入力して下さい",

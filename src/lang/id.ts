@@ -1194,6 +1194,8 @@ const data = {
     confirmPassword: "Kata sandi (masukkan ulang)",
     name: "Nama lengkap",
     emailPlaceHolder: "Silakan masukkan email",
+    emailNotice:
+      "Silakan daftar dengan alamat email yang akan terus digunakan oleh toko Anda. Jika penanggung jawab berganti dan alamat email tersebut tidak dapat digunakan lagi, Anda tidak akan dapat masuk maupun mengatur ulang kata sandi.",
     passwordPlaceHolder: "Silakan masukkan kata sandi",
     confirmPasswordPlaceHolder: "Silakan masukkan kata sandi yang sama",
     enterName: "Silakan masukkan nama lengkap",

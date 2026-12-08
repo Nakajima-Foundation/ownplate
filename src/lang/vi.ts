@@ -1187,6 +1187,8 @@ const data = {
     confirmPassword: "Mật khẩu (nhập lại)",
     name: "Họ tên",
     emailPlaceHolder: "Vui lòng nhập email",
+    emailNotice:
+      "Vui lòng đăng ký bằng địa chỉ email mà cửa hàng sẽ tiếp tục sử dụng. Nếu người phụ trách thay đổi và không thể sử dụng địa chỉ email đó nữa, bạn sẽ không thể đăng nhập cũng như đặt lại mật khẩu.",
     passwordPlaceHolder: "Vui lòng nhập mật khẩu",
     confirmPasswordPlaceHolder: "Vui lòng nhập mật khẩu giống nhau",
     enterName: "Vui lòng nhập họ tên",

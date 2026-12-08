@@ -1127,6 +1127,8 @@ const data = {
     confirmPassword: "密碼 (再次輸入)",
     name: "姓名",
     emailPlaceHolder: "請輸入郵箱地址",
+    emailNotice:
+      "請使用店鋪會一直使用的郵箱地址進行註冊。如果負責人變更後該郵箱地址無法使用，將無法登入，也無法重設密碼。",
     passwordPlaceHolder: "請輸入密碼",
     confirmPasswordPlaceHolder: "請再次輸入相同密碼",
     enterName: "請輸入姓名",
