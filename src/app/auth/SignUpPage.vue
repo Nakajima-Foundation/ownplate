@@ -25,8 +25,13 @@
           <div class="text-sm font-bold">
             {{ $t("admin.email") }}
           </div>
-          <div class="mt-1 text-xs font-bold text-black">
-            {{ $t("admin.emailNotice") }}
+          <div
+            class="mt-1 flex items-start rounded-lg border border-red-300 bg-red-50 p-3"
+          >
+            <i class="material-icons mr-2 text-lg text-red-700">warning</i>
+            <div class="text-xs font-bold text-black">
+              {{ $t("admin.emailNotice") }}
+            </div>
           </div>
 
           <div class="mt-1">
