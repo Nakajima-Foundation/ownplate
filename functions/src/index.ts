@@ -19,6 +19,7 @@ exportIfNeeded("stripeVerify2", "super/stripeVerify", exports);
 // exportIfNeeded("batchBigQueryPV", "batch/bigQueryPV", exports);
 
 exportIfNeeded("accountDelete2", "accountDelete", exports);
+exportIfNeeded("adminAccountDelete2", "adminAccountDelete", exports);
 
 exportIfNeeded("lineVerifyFriend2", "line/lineVerifyFriend", exports); // by user profile
 exportIfNeeded("lineValidate2", "line/lineValidate", exports); // callback, user and admin

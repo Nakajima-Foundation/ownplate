@@ -2,6 +2,7 @@ import { Firestore } from "firebase-admin/firestore";
 import { CallableRequest, HttpsError } from "firebase-functions/v2/https";
 import * as utils from "../../../lib/utils";
 import { ownPlateConfig } from "../../../common/project";
+import { stripeUserIdOf } from "../../../lib/stripeAccount";
 
 export const disconnect = async (db: Firestore, context: CallableRequest) => {
   const uid = utils.validate_admin_auth(context);
@@ -17,9 +18,7 @@ export const disconnect = async (db: Firestore, context: CallableRequest) => {
     const refStripe = db.doc(`/admins/${uid}/system/stripe`);
     // 解除する相手は、関数だけが書ける system/stripe を正とする
     const stripeInfo = (await refStripe.get()).data();
-    // 2020-06-22 より前の連携は、トークンの応答を包まずに保存している
-    const stripe_user_id =
-      stripeInfo?.auth?.stripe_user_id ?? stripeInfo?.stripe_user_id;
+    const stripe_user_id = stripeUserIdOf(stripeInfo);
     if (!stripe_user_id) {
       throw new HttpsError(
         "invalid-argument",
