@@ -73,6 +73,7 @@ const noticeKey = computed(() => {
 // 同意した本人。別のタブでログインし直されても、その人のアカウントを消さない。
 const consentedUid = ref("");
 const askConsent = () => {
+  if (phase.value !== "idle") return;
   consentedUid.value = auth.currentUser?.uid ?? "";
   phase.value = "consent";
 };
