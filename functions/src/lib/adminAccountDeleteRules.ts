@@ -1,5 +1,3 @@
-import { validateFirebaseId } from "./validator";
-
 export const REAUTH_WINDOW_ms = 5 * 60 * 1000;
 
 export const isRecentlyAuthenticated = (authTime_sec: unknown, now_ms: number): boolean => {
@@ -11,8 +9,9 @@ export const createTimeBudget = (now: () => number, budget_ms: number) => {
   return (): boolean => now() < deadline_ms;
 };
 
+// 記号入りの id も通す。自動採番でない id の店舗があると、弾いた時点でアカウントを消せなくなる。
 export const isRestaurantId = (id: unknown): id is string => {
-  return typeof id === "string" && validateFirebaseId(id);
+  return typeof id === "string" && !["", ".", ".."].includes(id) && !id.includes("/");
 };
 
 // 末尾の / が無いと、id が前方一致する別の店舗の画像まで消える。

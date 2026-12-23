@@ -1,6 +1,6 @@
 import type {
-  AdminAccountDeleteData,
   AdminAccountDeleteResult,
+  AdminAccountDeleteStep,
 } from "@/models/functionTypes";
 
 export type DeletionProgress =
@@ -15,7 +15,7 @@ export type DeletionProgress =
 
 export interface DeletionDeps {
   call: (
-    data: AdminAccountDeleteData,
+    data: AdminAccountDeleteStep,
   ) => Promise<{ data: AdminAccountDeleteResult }>;
   onProgress: (progress: DeletionProgress) => void;
   wait: (delay_ms: number) => Promise<void>;
@@ -24,7 +24,7 @@ export interface DeletionDeps {
 export const MAX_ATTEMPTS = 3;
 export const RETRY_DELAY_MS = 2000;
 // 注文が無くなった後の後片付けでは残り件数が 0 のまま呼び出しが続くので、余裕を持たせる。
-export const MAX_STALLED_CALLS = 30;
+export const MAX_STALLED_CALLS = 100;
 const TRANSIENT_CODES = [
   "functions/deadline-exceeded",
   "functions/unavailable",
@@ -39,7 +39,7 @@ const isTransient = (error: unknown): boolean =>
   TRANSIENT_CODES.includes(error.code);
 
 const callWithRetry = async (
-  data: AdminAccountDeleteData,
+  data: AdminAccountDeleteStep,
   deps: DeletionDeps,
   attempt = 1,
 ): Promise<AdminAccountDeleteResult> => {
@@ -60,8 +60,8 @@ const isResultOf = <S extends AdminAccountDeleteResult["step"]>(
 ): result is Extract<AdminAccountDeleteResult, { step: S }> =>
   result.step === step;
 
-const callStep = async <S extends AdminAccountDeleteData["step"]>(
-  data: AdminAccountDeleteData & { step: S },
+const callStep = async <S extends AdminAccountDeleteStep["step"]>(
+  data: AdminAccountDeleteStep & { step: S },
   deps: DeletionDeps,
 ) => {
   const result = await callWithRetry(data, deps);

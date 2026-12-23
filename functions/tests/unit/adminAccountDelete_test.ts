@@ -25,7 +25,7 @@ const world = ({ docs = {}, users = { owner: {} }, files = [], deauthorizeStripe
   const deauthorized: string[] = [];
   const deauthorize = deauthorizeStripe ?? (async (id: string) => void deauthorized.push(id));
   const deps = { db, auth, bucket, deauthorizeStripe: deauthorize, now: now ?? (() => NOW_ms) };
-  const call = (data: object, context: object = signedIn()) => adminAccountDelete(deps, data, context);
+  const call = (data: object, context: object = signedIn()) => adminAccountDelete(deps, { uid: "owner", ...data }, context);
   return { call, deps, store, authUsers, files: stored, deauthorized };
 };
 
@@ -49,6 +49,16 @@ describe("adminAccountDelete — who may call it", () => {
       await assert.rejects(call(step, {}), { code: "failed-precondition" });
     }
     assert.strictEqual(store.get("restaurants/shop1")?.publicFlag, true);
+  });
+
+  it("rejects every step when the signed-in user is not the one who agreed", async () => {
+    const { call, store, authUsers } = world({ docs: { ...shop("shop1"), ...started } });
+    for (const step of steps) {
+      await assert.rejects(call({ ...step, uid: "someone" }), { code: "permission-denied" });
+      await assert.rejects(call({ ...step, uid: undefined }), { code: "invalid-argument" });
+    }
+    assert.strictEqual(store.get("restaurants/shop1")?.publicFlag, true);
+    assert.ok(authUsers.has("owner"));
   });
 
   it("rejects an unknown step or a malformed restaurant id", async () => {
@@ -229,7 +239,7 @@ describe("adminAccountDelete — finish", () => {
       users: { owner: {}, kid: { customClaims: { parentUid: "owner" } } },
     });
     const auth = { ...deps.auth, deleteUser: () => Promise.reject(new Error("unavailable")) };
-    await assert.rejects(adminAccountDelete({ ...deps, auth }, { step: "finish" }, signedIn()), { code: "internal" });
+    await assert.rejects(adminAccountDelete({ ...deps, auth }, { uid: "owner", step: "finish" }, signedIn()), { code: "internal" });
     assert.strictEqual(store.has("admins/owner/children/kid"), true);
     await call({ step: "finish" });
     assert.strictEqual(authUsers.size, 0);

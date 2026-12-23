@@ -91,6 +91,7 @@ service cloud.firestore {
              && request.resource.data.status == 100
              && request.resource.data.uid == request.auth.uid
              && request.resource.data.ownerUid == get(/databases/$(database)/documents/restaurants/$(restaurantId)).data.uid
+             && get(/databases/$(database)/documents/restaurants/$(restaurantId)).data.get('deletedFlag', false) != true
              && request.resource.data.timeCreated == request.time
              && request.resource.data.updatedAt == request.time
              && isBoundedMap(request.resource.data.order)

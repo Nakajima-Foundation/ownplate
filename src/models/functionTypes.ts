@@ -186,10 +186,13 @@ export interface SendTestWebPushResult {
 }
 
 // 店舗管理者のアカウント削除。start → restaurant（done になるまで繰り返す）→ finish の順に呼ぶ。
-export type AdminAccountDeleteData =
+export type AdminAccountDeleteStep =
   | { step: "start" }
   | { step: "restaurant"; restaurantId: string }
   | { step: "finish" };
+
+// uid は同意した本人。別のタブでログインし直した人のアカウントを消さないために照合する。
+export type AdminAccountDeleteData = AdminAccountDeleteStep & { uid: string };
 
 export type AdminAccountDeleteResult =
   | { step: "start"; restaurantIds: string[] }

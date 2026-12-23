@@ -45,6 +45,12 @@ describe("restaurant ids", () => {
     assert.strictEqual(restaurantImagePrefix("shop1"), "images/restaurants/shop1/");
   });
 
+  it("accepts ids that were not generated automatically", () => {
+    for (const id of ["shop1", "shop-1", "shop_1", "店舗"]) {
+      assert.strictEqual(isRestaurantId(id), true, id);
+    }
+  });
+
   it("rejects ids that could widen the prefix or escape it", () => {
     for (const id of ["", "a/b", "..", "shop1/", undefined, null, 1, ["shop1"]]) {
       assert.strictEqual(isRestaurantId(id), false, String(id));

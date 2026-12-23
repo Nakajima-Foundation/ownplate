@@ -8,7 +8,7 @@
       <div v-if="noticeKey" class="mb-4 text-sm font-bold text-red-700">
         {{ $t(noticeKey) }}
       </div>
-      <button @click="phase = 'consent'" class="cursor-pointer">
+      <button @click="askConsent" class="cursor-pointer">
         <div
           class="inline-flex items-center justify-center rounded-full border-2 border-black/10 px-4 py-2"
         >
@@ -70,27 +70,41 @@ const noticeKey = computed(() => {
   return isInterrupted.value ? "profile.deleteAdminAccount.interrupted" : "";
 });
 
+// 同意した本人。別のタブでログインし直されても、その人のアカウントを消さない。
+const consentedUid = ref("");
+const askConsent = () => {
+  consentedUid.value = auth.currentUser?.uid ?? "";
+  phase.value = "consent";
+};
+
 const wait = (delay_ms: number) =>
   new Promise<void>((resolve) => window.setTimeout(resolve, delay_ms));
 
 // この画面はサインアウトで消えるので、完了は App 直下のダイアログで知らせる。
-const completeDeletion = async () => {
+const completeDeletion = async (uid: string) => {
   dialogStore.setInfo({ code: "profile.deleteAdminAccount.completed" });
-  await signOut(auth);
+  if (auth.currentUser?.uid !== uid) return;
+  try {
+    await signOut(auth);
+  } catch (error) {
+    console.error("Failed to sign out after the deletion:", error);
+    Sentry.captureException(error);
+  }
 };
 
 const deleteAccount = async () => {
   if (phase.value === "deleting") return;
+  const uid = consentedUid.value;
   phase.value = "deleting";
   progress.value = { step: "start" };
   hasFailed.value = false;
   try {
     await runAdminAccountDeletion({
-      call: adminAccountDelete,
+      call: (step) => adminAccountDelete({ ...step, uid }),
       onProgress: (next) => (progress.value = next),
       wait,
     });
-    await completeDeletion();
+    await completeDeletion(uid);
   } catch (error) {
     console.error("Failed to delete the admin account:", error);
     Sentry.captureException(error);
