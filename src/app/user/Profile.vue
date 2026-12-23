@@ -48,6 +48,11 @@
           </a>
         </div>
 
+        <!-- Delete Admin Account -->
+        <div v-if="user.email">
+          <ProfileDeleteAdminAccount />
+        </div>
+
         <!-- Delete Account and Phone Login -->
         <div v-if="user.phoneNumber">
           <ProfileDeleteAccount />
@@ -66,6 +71,7 @@ import { signOut } from "firebase/auth";
 
 import ProfileLogin from "@/app/user/Profile/Login.vue";
 import ProfileDeleteAccount from "@/app/user/Profile/DeleteAccount.vue";
+import ProfileDeleteAdminAccount from "@/app/user/Profile/DeleteAdminAccount.vue";
 import ProfileLoginStatus from "@/app/user/Profile/LoginStatus.vue";
 import ProfileTotpSettings from "@/app/user/Profile/TotpSettings.vue";
 import ProfileLine from "@/app/user/Profile/Line.vue";
@@ -86,6 +92,7 @@ export default defineComponent({
     AddressButton,
     ProfileLogin,
     ProfileDeleteAccount,
+    ProfileDeleteAdminAccount,
     ProfileLoginStatus,
     ProfileTotpSettings,
     ProfileLine,

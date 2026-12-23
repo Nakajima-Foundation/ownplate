@@ -46,6 +46,29 @@ const data = {
     description: "この店舗で保存されているカード情報を管理できます",
   },
   profile: {
+    deleteAdminAccount: {
+      subAccountNotice:
+        "サブアカウントでは削除できません。親アカウントの管理者に、サブアカウントの解除を依頼してください。",
+      interrupted:
+        "アカウントの削除が途中です。「アカウント削除」を押すと、続きから削除できます。",
+      failed:
+        "削除が途中で止まりました。「アカウント削除」をもう一度押すと、続きから削除できます。",
+      warningRestore: "削除したデータは復元できません。",
+      warningOrderHistory: "お客様の注文履歴からも、お店の注文が消えます。",
+      warningStripe:
+        "Stripe のアカウントは削除されません。お店で管理してください。",
+      agreeNoLiability: "何があっても運営は責任を負わないことに同意します",
+      agreeNoRestore: "削除したデータは復活できないことを理解しました",
+      agreeSubAccounts:
+        "サブアカウントも削除され、ログインできなくなることを理解しました",
+      proceed: "本人確認へ進む",
+      deleting: "アカウントを削除中…",
+      deletingRestaurant: "{current}/{total} 店舗を削除中…",
+      remainingOrders: "注文の残り: {count} 件",
+      keepOpen:
+        "ページを閉じずにお待ちください。閉じた場合は、マイページから削除を再開できます。",
+      completed: "アカウントを削除しました",
+    },
     title: "マイページ",
     address: "アドレス",
     resetAddress: "アドレス削除",

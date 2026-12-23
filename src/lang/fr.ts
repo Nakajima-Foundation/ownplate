@@ -48,6 +48,32 @@ const data = {
       "Gérer les informations de carte enregistrées pour ce restaurant",
   },
   profile: {
+    deleteAdminAccount: {
+      subAccountNotice:
+        "Les sous-comptes ne peuvent pas être supprimés ici. Demandez à l'administrateur du compte principal de retirer votre sous-compte.",
+      interrupted:
+        "La suppression de votre compte n'est pas terminée. Appuyez sur « Delete Account » pour la reprendre.",
+      failed:
+        "La suppression s'est interrompue. Appuyez à nouveau sur « Delete Account » pour la reprendre.",
+      warningRestore: "Les données supprimées ne peuvent pas être restaurées.",
+      warningOrderHistory:
+        "Les commandes de vos restaurants disparaîtront aussi de l'historique de commandes de vos clients.",
+      warningStripe:
+        "Votre compte Stripe ne sera pas supprimé. Veuillez le gérer vous-même.",
+      agreeNoLiability:
+        "J'accepte que l'exploitant n'assume aucune responsabilité, quoi qu'il arrive",
+      agreeNoRestore:
+        "Je comprends que les données supprimées ne peuvent pas être récupérées",
+      agreeSubAccounts:
+        "Je comprends que les sous-comptes seront aussi supprimés et ne pourront plus se connecter",
+      proceed: "Vérifier l'identité",
+      deleting: "Suppression du compte…",
+      deletingRestaurant: "Suppression du restaurant {current}/{total}…",
+      remainingOrders: "Commandes restantes : {count}",
+      keepOpen:
+        "Veuillez ne pas fermer cette page. Si vous la fermez, vous pourrez reprendre la suppression depuis My Page.",
+      completed: "Votre compte a été supprimé",
+    },
     title: "My Page",
     address: "Informations personnelles",
     resetAddress: "Réinitialiser les informations",

@@ -46,6 +46,31 @@ const data = {
     description: "Mengelola informasi kartu yang disimpan di toko ini",
   },
   profile: {
+    deleteAdminAccount: {
+      subAccountNotice:
+        "Subakun tidak dapat dihapus di sini. Mintalah pengelola akun induk untuk melepaskan subakun Anda.",
+      interrupted:
+        'Penghapusan akun belum selesai. Tekan "Hapus akun" untuk melanjutkannya.',
+      failed:
+        'Penghapusan terhenti di tengah jalan. Tekan "Hapus akun" sekali lagi untuk melanjutkannya.',
+      warningRestore: "Data yang sudah dihapus tidak dapat dipulihkan.",
+      warningOrderHistory:
+        "Pesanan restoran Anda juga akan hilang dari riwayat pesanan pelanggan.",
+      warningStripe: "Akun Stripe tidak ikut dihapus. Silakan kelola sendiri.",
+      agreeNoLiability:
+        "Saya setuju bahwa pihak pengelola layanan tidak bertanggung jawab atas apa pun yang terjadi",
+      agreeNoRestore:
+        "Saya mengerti bahwa data yang dihapus tidak dapat dikembalikan",
+      agreeSubAccounts:
+        "Saya mengerti bahwa subakun juga akan dihapus dan tidak dapat masuk lagi",
+      proceed: "Verifikasi identitas",
+      deleting: "Sedang menghapus akun…",
+      deletingRestaurant: "Sedang menghapus restoran {current}/{total}…",
+      remainingOrders: "Sisa pesanan: {count}",
+      keepOpen:
+        "Mohon tunggu tanpa menutup halaman ini. Jika tertutup, Anda dapat melanjutkan penghapusan dari Halaman saya.",
+      completed: "Akun telah dihapus",
+    },
     title: "Halaman saya",
     address: "Alamat",
     resetAddress: "Hapus alamat",

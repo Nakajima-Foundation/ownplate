@@ -45,6 +45,30 @@ const data = {
     description: "이 매장에 저장된 카드 정보를 관리할 수 있습니다",
   },
   profile: {
+    deleteAdminAccount: {
+      subAccountNotice:
+        "서브 계정에서는 삭제할 수 없습니다. 상위 계정 관리자에게 서브 계정 해제를 요청해 주세요.",
+      interrupted:
+        '계정 삭제가 완료되지 않았습니다. "계정 삭제"를 누르면 이어서 삭제할 수 있습니다.',
+      failed:
+        '삭제가 도중에 중단되었습니다. "계정 삭제"를 다시 누르면 이어서 삭제할 수 있습니다.',
+      warningRestore: "삭제한 데이터는 복원할 수 없습니다.",
+      warningOrderHistory: "고객의 주문 내역에서도 매장의 주문이 사라집니다.",
+      warningStripe:
+        "Stripe 계정은 삭제되지 않습니다. 매장에서 직접 관리해 주세요.",
+      agreeNoLiability:
+        "어떤 일이 있어도 운영자는 책임을 지지 않는다는 데 동의합니다",
+      agreeNoRestore: "삭제한 데이터는 되살릴 수 없음을 이해했습니다",
+      agreeSubAccounts:
+        "서브 계정도 삭제되어 로그인할 수 없게 됨을 이해했습니다",
+      proceed: "본인 확인으로 이동",
+      deleting: "계정을 삭제하는 중…",
+      deletingRestaurant: "{current}/{total} 매장 삭제 중…",
+      remainingOrders: "남은 주문: {count}건",
+      keepOpen:
+        "페이지를 닫지 말고 기다려 주세요. 닫은 경우에는 마이페이지에서 삭제를 다시 시작할 수 있습니다.",
+      completed: "계정이 삭제되었습니다",
+    },
     title: "마이페이지",
     address: "주소",
     resetAddress: "주소 삭제",

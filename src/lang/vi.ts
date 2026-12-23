@@ -45,6 +45,30 @@ const data = {
     description: "Quản lý thông tin thẻ được lưu tại cửa hàng này",
   },
   profile: {
+    deleteAdminAccount: {
+      subAccountNotice:
+        "Không thể xóa tại tài khoản phụ. Vui lòng yêu cầu quản trị viên của tài khoản chính hủy tài khoản phụ của bạn.",
+      interrupted:
+        'Việc xóa tài khoản chưa hoàn tất. Nhấn "Xóa tài khoản" để tiếp tục.',
+      failed:
+        'Việc xóa đã dừng giữa chừng. Nhấn "Xóa tài khoản" lần nữa để tiếp tục.',
+      warningRestore: "Dữ liệu đã xóa không thể khôi phục.",
+      warningOrderHistory:
+        "Đơn hàng của nhà hàng cũng sẽ biến mất khỏi lịch sử đặt hàng của khách.",
+      warningStripe: "Tài khoản Stripe sẽ không bị xóa. Vui lòng tự quản lý.",
+      agreeNoLiability:
+        "Tôi đồng ý rằng đơn vị vận hành không chịu bất kỳ trách nhiệm nào trong mọi trường hợp",
+      agreeNoRestore: "Tôi hiểu rằng dữ liệu đã xóa không thể lấy lại",
+      agreeSubAccounts:
+        "Tôi hiểu rằng tài khoản phụ cũng bị xóa và không thể đăng nhập nữa",
+      proceed: "Xác minh danh tính",
+      deleting: "Đang xóa tài khoản…",
+      deletingRestaurant: "Đang xóa nhà hàng {current}/{total}…",
+      remainingOrders: "Số đơn hàng còn lại: {count}",
+      keepOpen:
+        "Vui lòng chờ và không đóng trang này. Nếu đã đóng, bạn có thể tiếp tục xóa từ Trang của tôi.",
+      completed: "Tài khoản đã được xóa",
+    },
     title: "Trang của tôi",
     address: "Địa chỉ",
     resetAddress: "Xóa địa chỉ",
