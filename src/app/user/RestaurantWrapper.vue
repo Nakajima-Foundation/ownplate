@@ -25,6 +25,7 @@ import {
   useUserData,
   useRestaurantId,
   collectionData,
+  errorCode,
 } from "@/utils/utils";
 
 import NotFound from "@/components/NotFound.vue";
@@ -50,15 +51,24 @@ export default defineComponent({
 
     const restaurantId = useRestaurantId();
 
+    const readRestaurant = async () => {
+      try {
+        const restaurant = await getDoc(
+          doc(db, `restaurants/${restaurantId.value}`),
+        );
+        return restaurant.data();
+      } catch (error) {
+        // rules は、存在しない店舗と非公開の店舗を区別せず権限エラーで断る。
+        if (errorCode(error) === "permission-denied") return undefined;
+        throw error;
+      }
+    };
+
     const updateRestaurant = async () => {
-      const restaurant = await getDoc(
-        doc(db, `restaurants/${restaurantId.value}`),
-      );
-      shopInfo.value = collectionData<RestaurantInfoData>(
-        restaurant.data() || {},
-      );
+      const restaurant = await readRestaurant();
+      shopInfo.value = collectionData<RestaurantInfoData>(restaurant || {});
       const exist_and_public =
-        restaurant.exists() &&
+        restaurant !== undefined &&
         !shopInfo.value.deletedFlag &&
         shopInfo.value.publicFlag;
 

@@ -42,6 +42,9 @@ test.describe("店舗ページ（エミュレーター）", () => {
 
   test("公開されていない店舗は見つからない扱いになる", async ({ page }) => {
     await page.goto("/r/does-not-exist-e2e");
+    await expect(
+      page.getByText("The page you're looking for can't be found."),
+    ).toBeVisible();
     await expect(page.getByText(SEED_RESTAURANT_NAME)).toHaveCount(0);
   });
 });
