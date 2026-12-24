@@ -109,11 +109,11 @@ jobs:
         node-version: ${{ matrix.node-version }}
         check-latest: true
         cache: 'yarn'
-    # Firestore エミュレーターは JDK21 以上でないと起動しない。
+    # Firestore エミュレーターは JDK25 以上でないと起動しない。
     - uses: actions/setup-java@v5
       with:
         distribution: 'temurin'
-        java-version: '21'
+        java-version: '25'
     - run: cp src/config/default/ownplate-dev.ts src/config/project.ts
     - run: yarn install
     # deploy.yml と同じで、重いので package.json には入れずここで入れる。
