@@ -50,7 +50,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@firebase/rules-unit-testing": "^5.0.2",
+    "@firebase/rules-unit-testing": "^6.0.0",
     "@types/google-libphonenumber": "^7.4.31",
     "@types/validator": "^13.15.11",
     "eslint": "^10.17.0",
