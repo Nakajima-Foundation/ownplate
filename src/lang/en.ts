@@ -53,6 +53,8 @@ const data = {
         'Your account deletion is not finished. Press "Delete Account" to resume it.',
       failed:
         'The deletion stopped partway. Press "Delete Account" again to resume it.',
+      warningScope:
+        "All of your restaurants, including their menus and orders, will be deleted.",
       warningRestore: "Deleted data cannot be restored.",
       warningOrderHistory:
         "Your restaurants' orders will also disappear from your customers' order history.",

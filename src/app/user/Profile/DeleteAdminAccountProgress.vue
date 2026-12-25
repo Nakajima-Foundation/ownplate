@@ -1,9 +1,11 @@
 <template>
   <div class="fixed inset-0 z-50 flex items-center justify-center bg-black/50">
     <div
+      ref="modal"
       role="alertdialog"
       aria-modal="true"
-      class="mx-4 w-full max-w-md rounded-lg bg-white p-6 text-center shadow-lg"
+      tabindex="-1"
+      class="mx-4 w-full max-w-md rounded-lg bg-white p-6 text-center shadow-lg outline-none"
     >
       <div role="status">
         <div class="text-lg font-bold">
@@ -40,7 +42,13 @@
 </template>
 
 <script setup lang="ts">
+import { ref } from "vue";
+
 import type { DeletionProgress } from "@/lib/adminAccountDeletion";
+import { useModalFocus } from "@/utils/modalFocus";
 
 defineProps<{ progress: DeletionProgress }>();
+
+const modal = ref<HTMLElement | null>(null);
+useModalFocus(modal);
 </script>

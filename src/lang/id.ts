@@ -53,6 +53,8 @@ const data = {
         'Penghapusan akun belum selesai. Tekan "Hapus akun" untuk melanjutkannya.',
       failed:
         'Penghapusan terhenti di tengah jalan. Tekan "Hapus akun" sekali lagi untuk melanjutkannya.',
+      warningScope:
+        "Semua restoran Anda beserta menu dan pesanannya akan dihapus.",
       warningRestore: "Data yang sudah dihapus tidak dapat dipulihkan.",
       warningOrderHistory:
         "Pesanan restoran Anda juga akan hilang dari riwayat pesanan pelanggan.",

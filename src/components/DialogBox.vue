@@ -18,12 +18,14 @@
           </div>
         </div>
         <div class="mt-4 text-center">
-          <div
+          <button
+            ref="infoCloseButton"
+            type="button"
             class="inline-flex h-12 min-h-[36px] min-w-[128px] cursor-pointer items-center justify-center rounded-full bg-black/5 px-6 text-base font-bold text-black opacity-60"
             @click="close"
           >
             {{ $t("menu.close") }}
-          </div>
+          </button>
         </div>
       </div>
 
@@ -82,7 +84,7 @@
 </template>
 
 <script lang="ts">
-import { defineComponent, computed } from "vue";
+import { defineComponent, computed, nextTick, ref, watch } from "vue";
 import * as Sentry from "@sentry/vue";
 
 import { useDialogStore } from "@/store/dialog";
@@ -99,6 +101,11 @@ export default defineComponent({
     });
     const info = computed(() => {
       return dialogStore.dialog?.info;
+    });
+    const infoCloseButton = ref<HTMLButtonElement | null>(null);
+    watch(info, async () => {
+      await nextTick();
+      infoCloseButton.value?.focus();
     });
     const error = computed(() => {
       return dialogStore.dialog?.error;
@@ -133,6 +140,7 @@ export default defineComponent({
       isVisible,
       alert,
       info,
+      infoCloseButton,
       error,
       errorMessage,
       errorMessage2,

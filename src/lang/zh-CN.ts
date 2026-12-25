@@ -50,6 +50,7 @@ const data = {
         "子账号无法在此删除。请向主账户的管理员申请解除子账号。",
       interrupted: "账户删除尚未完成。按“删除账户”即可继续删除。",
       failed: "删除中途停止。再次按“删除账户”即可继续删除。",
+      warningScope: "所有店铺及其菜单和订单信息都会被删除。",
       warningRestore: "已删除的数据无法恢复。",
       warningOrderHistory: "顾客的订单记录中，本店的订单也会消失。",
       warningStripe: "Stripe 账户不会被删除。请由店铺自行管理。",

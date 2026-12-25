@@ -1,9 +1,11 @@
 <template>
   <div class="fixed inset-0 z-50 flex items-center justify-center bg-black/50">
     <div
+      ref="modal"
       role="dialog"
       aria-modal="true"
-      class="mx-4 max-h-[90vh] w-full max-w-md overflow-y-auto rounded-lg bg-white p-6 text-left shadow-lg"
+      tabindex="-1"
+      class="mx-4 max-h-[90vh] w-full max-w-md overflow-y-auto rounded-lg bg-white p-6 text-left shadow-lg outline-none"
     >
       <div class="text-xl font-bold text-red-700">
         {{ $t("profile.deleteAccount") }}
@@ -52,7 +54,14 @@
 <script setup lang="ts">
 import { ref } from "vue";
 
-const WARNING_KEYS = ["warningRestore", "warningOrderHistory", "warningStripe"];
+import { useModalFocus } from "@/utils/modalFocus";
+
+const WARNING_KEYS = [
+  "warningScope",
+  "warningRestore",
+  "warningOrderHistory",
+  "warningStripe",
+];
 const AGREEMENT_KEYS = [
   "agreeNoLiability",
   "agreeNoRestore",
@@ -61,4 +70,7 @@ const AGREEMENT_KEYS = [
 
 const emit = defineEmits<{ (e: "agree"): void; (e: "cancel"): void }>();
 const agreed = ref<string[]>([]);
+
+const modal = ref<HTMLElement | null>(null);
+useModalFocus(modal);
 </script>

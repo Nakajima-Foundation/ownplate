@@ -55,6 +55,8 @@ const data = {
         "La suppression de votre compte n'est pas terminée. Appuyez sur « Delete Account » pour la reprendre.",
       failed:
         "La suppression s'est interrompue. Appuyez à nouveau sur « Delete Account » pour la reprendre.",
+      warningScope:
+        "Tous vos restaurants seront supprimés, ainsi que leurs menus et leurs commandes.",
       warningRestore: "Les données supprimées ne peuvent pas être restaurées.",
       warningOrderHistory:
         "Les commandes de vos restaurants disparaîtront aussi de l'historique de commandes de vos clients.",

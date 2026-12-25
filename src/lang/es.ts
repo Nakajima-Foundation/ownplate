@@ -9,6 +9,8 @@ const data = {
         "La eliminación de su cuenta no ha terminado. Pulse «Eliminar cuenta» para reanudarla.",
       failed:
         "La eliminación se detuvo a medias. Pulse «Eliminar cuenta» otra vez para reanudarla.",
+      warningScope:
+        "Se eliminarán todos sus restaurantes, junto con sus menús y pedidos.",
       warningRestore: "Los datos eliminados no se pueden restaurar.",
       warningOrderHistory:
         "Los pedidos de sus restaurantes también desaparecerán del historial de pedidos de sus clientes.",

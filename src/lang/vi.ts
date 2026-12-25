@@ -52,6 +52,8 @@ const data = {
         'Việc xóa tài khoản chưa hoàn tất. Nhấn "Xóa tài khoản" để tiếp tục.',
       failed:
         'Việc xóa đã dừng giữa chừng. Nhấn "Xóa tài khoản" lần nữa để tiếp tục.',
+      warningScope:
+        "Tất cả nhà hàng của bạn, cùng với thực đơn và đơn hàng, sẽ bị xóa.",
       warningRestore: "Dữ liệu đã xóa không thể khôi phục.",
       warningOrderHistory:
         "Đơn hàng của nhà hàng cũng sẽ biến mất khỏi lịch sử đặt hàng của khách.",

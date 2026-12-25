@@ -8,7 +8,7 @@
       <div v-if="noticeKey" class="mb-4 text-sm font-bold text-red-700">
         {{ $t(noticeKey) }}
       </div>
-      <button @click="askConsent" class="cursor-pointer">
+      <button ref="deleteButton" @click="askConsent" class="cursor-pointer">
         <div
           class="inline-flex items-center justify-center rounded-full border-2 border-black/10 px-4 py-2"
         >
@@ -38,7 +38,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, onMounted, ref } from "vue";
+import { computed, nextTick, onMounted, ref, watch } from "vue";
 import { signOut } from "firebase/auth";
 import { doc, getDoc } from "firebase/firestore";
 import * as Sentry from "@sentry/vue";
@@ -127,6 +127,13 @@ const checkInterrupted = async () => {
     console.warn("Failed to read the account deletion record:", error);
   }
 };
+
+// 取り消しや失敗で閉じたら、開いたボタンへ戻す。完了のときは、お知らせのダイアログに任せる。
+const deleteButton = ref<HTMLButtonElement | null>(null);
+watch(phase, async (next) => {
+  await nextTick();
+  if (next === "idle" && !dialogStore.dialog) deleteButton.value?.focus();
+});
 
 onMounted(checkInterrupted);
 </script>

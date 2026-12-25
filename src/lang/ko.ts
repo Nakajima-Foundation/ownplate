@@ -52,6 +52,7 @@ const data = {
         '계정 삭제가 완료되지 않았습니다. "계정 삭제"를 누르면 이어서 삭제할 수 있습니다.',
       failed:
         '삭제가 도중에 중단되었습니다. "계정 삭제"를 다시 누르면 이어서 삭제할 수 있습니다.',
+      warningScope: "모든 매장과 메뉴, 주문 정보가 삭제됩니다.",
       warningRestore: "삭제한 데이터는 복원할 수 없습니다.",
       warningOrderHistory: "고객의 주문 내역에서도 매장의 주문이 사라집니다.",
       warningStripe:

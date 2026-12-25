@@ -50,6 +50,7 @@ const data = {
         "子賬號無法在此刪除。請向主賬戶的管理員申請解除子賬號。",
       interrupted: "賬戶刪除尚未完成。按「刪除賬戶」即可繼續刪除。",
       failed: "刪除中途停止。再次按「刪除賬戶」即可繼續刪除。",
+      warningScope: "所有店鋪及其菜單和訂單資訊都會被刪除。",
       warningRestore: "已刪除的資料無法復原。",
       warningOrderHistory: "顧客的訂單記錄中，本店的訂單也會消失。",
       warningStripe: "Stripe 賬戶不會被刪除。請由店鋪自行管理。",
