@@ -47,11 +47,25 @@ const leaveInviters = async (db: Firestore, uid: string, parentUid?: string): Pr
   await Promise.all(inviters.filter((inviter) => inviter !== parentUid).map((inviter) => db.doc(`admins/${inviter}/children/${uid}`).delete()));
 };
 
+const disconnectStripe = async (deps: AccountDeleteDeps, uid: string): Promise<void> => {
+  const stripeUserId = stripeUserIdOf((await deps.db.doc(`admins/${uid}/system/stripe`).get()).data());
+  if (!stripeUserId) {
+    return;
+  }
+  try {
+    await deps.deauthorizeStripe(stripeUserId);
+  } catch (error) {
+    // 解除できなくても削除は止めない。Stripe のアカウントは店舗側で管理する。
+    log_error(error instanceof Error ? error : new Error(String(error)));
+  }
+};
+
 // 承諾していない相手のデータと Auth には触れない。招待を送るだけで他人を消せてしまうため。
 const removeChild = async (deps: AccountDeleteDeps, uid: string, childUid: string): Promise<void> => {
   const child = await findAuthUser(deps.auth, childUid);
   if (child && isChildOf(child.customClaims, uid)) {
     await leaveInviters(deps.db, childUid, uid);
+    await disconnectStripe(deps, childUid);
     await deleteAdminData(deps.db, childUid);
     await deleteAuthUser(deps.auth, childUid);
   }
@@ -65,19 +79,6 @@ const removeChildren = async (deps: AccountDeleteDeps, uid: string): Promise<voi
     if (child.id !== uid) {
       await removeChild(deps, uid, child.id);
     }
-  }
-};
-
-const disconnectStripe = async (deps: AccountDeleteDeps, uid: string): Promise<void> => {
-  const stripeUserId = stripeUserIdOf((await deps.db.doc(`admins/${uid}/system/stripe`).get()).data());
-  if (!stripeUserId) {
-    return;
-  }
-  try {
-    await deps.deauthorizeStripe(stripeUserId);
-  } catch (error) {
-    // 解除できなくても削除は止めない。Stripe のアカウントは店舗側で管理する。
-    log_error(error instanceof Error ? error : new Error(String(error)));
   }
 };
 

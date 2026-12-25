@@ -269,6 +269,15 @@ describe("adminAccountDelete — finish", () => {
     assert.strictEqual(has(failing.store, "admins/owner"), false);
   });
 
+  it("disconnects the Stripe of deleted sub accounts, and leaves the others alone", async () => {
+    const stripe = (uid: string) => ({ [`admins/${uid}/system/stripe`]: { auth: { stripe_user_id: `acct_${uid}` } } });
+    const docs = { ...started, ...childDocs("mine"), ...childDocs("pending"), ...stripe("mine"), ...stripe("pending") };
+    const { call, store, deauthorized } = world({ docs, users: { owner: {}, mine: { customClaims: { parentUid: "owner" } }, pending: {} } });
+    await call({ step: "finish" });
+    assert.deepStrictEqual(deauthorized, ["acct_mine"]);
+    assert.ok(store.has("admins/pending/system/stripe"));
+  });
+
   const ownData = {
     ...started,
     "admins/owner": {},
