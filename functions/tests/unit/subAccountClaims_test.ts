@@ -1,7 +1,7 @@
 import { describe, it } from "node:test";
 import assert from "node:assert";
 
-import { claimsAfterLeavingParent } from "../../src/lib/subAccountClaims";
+import { claimsAfterLeavingParent, isChildOf } from "../../src/lib/subAccountClaims";
 
 // 親が子アカウントを外すときに、相手の権限情報をどう書き直すか。
 // null は「書き換えない」。招待しただけの相手や他の親の子は、こちらから触らない。
@@ -30,5 +30,14 @@ describe("claimsAfterLeavingParent", () => {
 
   it("does not match a parentUid of another type", () => {
     assert.strictEqual(claimsAfterLeavingParent({ parentUid: ["parent"] }, "parent"), null);
+  });
+});
+
+describe("isChildOf", () => {
+  it("is true only for a child of this parent", () => {
+    assert.strictEqual(isChildOf({ parentUid: "parent" }, "parent"), true);
+    assert.strictEqual(isChildOf({ parentUid: "other" }, "parent"), false);
+    assert.strictEqual(isChildOf({}, "parent"), false);
+    assert.strictEqual(isChildOf(undefined, "parent"), false);
   });
 });

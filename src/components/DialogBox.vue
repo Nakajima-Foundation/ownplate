@@ -4,7 +4,29 @@
       class="op-dialog mx-2 my-6 rounded-lg bg-white pt-6 pr-6 pb-6 pl-6 shadow-lg"
     >
       <div class="text-center">
-        <i class="material-icons text-5xl! text-red-700">warning</i>
+        <i v-if="info" class="material-icons text-op-teal text-5xl!">
+          check_circle
+        </i>
+        <i v-else class="material-icons text-5xl! text-red-700">warning</i>
+      </div>
+
+      <!-- Info Message -->
+      <div v-if="info">
+        <div class="mt-4 text-center">
+          <div class="text-xl font-bold text-black opacity-60">
+            {{ $t(info.code) }}
+          </div>
+        </div>
+        <div class="mt-4 text-center">
+          <button
+            ref="infoCloseButton"
+            type="button"
+            class="inline-flex h-12 min-h-[36px] min-w-[128px] cursor-pointer items-center justify-center rounded-full bg-black/5 px-6 text-base font-bold text-black opacity-60"
+            @click="close"
+          >
+            {{ $t("menu.close") }}
+          </button>
+        </div>
       </div>
 
       <!-- Error Message -->
@@ -62,7 +84,7 @@
 </template>
 
 <script lang="ts">
-import { defineComponent, computed } from "vue";
+import { defineComponent, computed, nextTick, ref, watch } from "vue";
 import * as Sentry from "@sentry/vue";
 
 import { useDialogStore } from "@/store/dialog";
@@ -77,11 +99,19 @@ export default defineComponent({
     const alert = computed(() => {
       return dialogStore.dialog?.alert;
     });
+    const info = computed(() => {
+      return dialogStore.dialog?.info;
+    });
+    const infoCloseButton = ref<HTMLButtonElement | null>(null);
+    watch(info, async () => {
+      await nextTick();
+      infoCloseButton.value?.focus();
+    });
     const error = computed(() => {
       return dialogStore.dialog?.error;
     });
     const isVisible = computed(() => {
-      return !!(error.value || alert.value);
+      return !!(error.value || alert.value || info.value);
     });
     const errorMessage = computed(() => {
       // 例外を捕まえずに出すダイアログ（結果が失敗だったときなど）は、送るものが無い。
@@ -109,6 +139,8 @@ export default defineComponent({
     return {
       isVisible,
       alert,
+      info,
+      infoCloseButton,
       error,
       errorMessage,
       errorMessage2,

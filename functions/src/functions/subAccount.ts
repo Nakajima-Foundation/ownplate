@@ -8,6 +8,7 @@ import { SubAccountInvitateData, SubAccountInvitationAcceptDenyData, SubAccountD
 import isEmail from "validator/lib/isEmail";
 import { validateFirebaseId } from "../lib/validator";
 import { claimsAfterLeavingParent } from "../lib/subAccountClaims";
+import { findAuthUser } from "../lib/authUser";
 
 import { Context } from "../models/TestType";
 
@@ -194,10 +195,15 @@ export const deleteChild = async (db: Firestore, data: SubAccountDeleteChildData
       const messageRef = db.doc(`/admins/${childUid}/messages/childInvitation${adminUid}`);
       const messageDoc = await tr.get(messageRef);
 
-      if (!childDoc || !childDoc.exists || !messageDoc || !messageDoc.exists) {
+      if (!childDoc.exists) {
         throw new HttpsError("invalid-argument", "The child or message does not exist.");
       }
-      const claims = claimsAfterLeavingParent((await getAuth().getUser(childUid)).customClaims, adminUid);
+      const child = await findAuthUser(getAuth(), childUid);
+      // 相手のアカウントが消えていると招待 message も残っていないことがあるので、そのときは問わない
+      if (child && !messageDoc.exists) {
+        throw new HttpsError("invalid-argument", "The child or message does not exist.");
+      }
+      const claims = child && claimsAfterLeavingParent(child.customClaims, adminUid);
       if (claims) {
         await getAuth().setCustomUserClaims(childUid, claims);
       }

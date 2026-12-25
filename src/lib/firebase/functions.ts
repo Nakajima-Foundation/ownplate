@@ -1,6 +1,8 @@
 import { functionsJP } from "@/lib/firebase/firebase9";
 import { httpsCallable } from "firebase/functions";
 import type {
+  AdminAccountDeleteData,
+  AdminAccountDeleteResult,
   DispatchData,
   LineVerifyFriendData,
   SubAccountDeleteChildData,
@@ -160,3 +162,11 @@ export const sendTestWebPush = httpsCallable<
   SendTestWebPushResult,
   { result: boolean; sent: number; failed: number; targets: number }
 >(functionsJP, "sendTestWebPush2");
+// サーバー側の制限時間と合わせる。既定の 70 秒だと、削除が続いているのに失敗扱いになる。
+const ADMIN_ACCOUNT_DELETE_TIMEOUT_MS = 540 * 1000;
+export const adminAccountDelete = httpsCallable<
+  AdminAccountDeleteData,
+  AdminAccountDeleteResult
+>(functionsJP, "adminAccountDelete2", {
+  timeout: ADMIN_ACCOUNT_DELETE_TIMEOUT_MS,
+});

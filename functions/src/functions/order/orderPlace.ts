@@ -168,6 +168,10 @@ export const place = async (db: Firestore, data: OrderPlacedData, context: Calla
 
   try {
     const restaurantData = await utils.get_restaurant(db, restaurantId) as RestaurantInfoData;
+    // 確定の直前まで進んでいた注文は rules を通らない。削除済みの店舗で与信を取らないよう、ここで断る。
+    if (restaurantData.deletedFlag) {
+      throw new HttpsError("failed-precondition", "This restaurant has been deleted.");
+    }
     const restaurantOwnerUid = restaurantData.uid;
     if (!enableStripe) {
       const payment = (await db.doc(`/admins/${restaurantOwnerUid}/public/payment`).get()).data();

@@ -46,6 +46,33 @@ const data = {
     description: "Manage your saved card information for this restaurant",
   },
   profile: {
+    deleteAdminAccount: {
+      subAccountNotice:
+        "Sub-accounts cannot be deleted here. Ask the administrator of the parent account to remove your sub-account.",
+      interrupted:
+        'Your account deletion is not finished. Press "Delete Account" to resume it.',
+      failed:
+        'The deletion stopped partway. Press "Delete Account" again to resume it.',
+      warningScope:
+        "All of your restaurants, including their menus and orders, will be deleted.",
+      warningRestore: "Deleted data cannot be restored.",
+      warningOrderHistory:
+        "Your restaurants' orders will also disappear from your customers' order history.",
+      warningStripe:
+        "Your Stripe account will not be deleted. Please manage it yourself.",
+      agreeNoLiability:
+        "I agree that the operator bears no responsibility whatsoever",
+      agreeNoRestore: "I understand that deleted data cannot be recovered",
+      agreeSubAccounts:
+        "I understand that sub-accounts will also be deleted and can no longer sign in",
+      proceed: "Verify identity",
+      deleting: "Deleting your account…",
+      deletingRestaurant: "Deleting restaurant {current}/{total}…",
+      remainingOrders: "Orders remaining: {count}",
+      keepOpen:
+        "Please keep this page open. If you close it, you can resume the deletion from My Page.",
+      completed: "Your account has been deleted",
+    },
     title: "My Page",
     address: "Personal Info",
     resetAddress: "Reset info",

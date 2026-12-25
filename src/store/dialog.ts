@@ -18,7 +18,12 @@ interface DialogErrorData {
 interface DialogTipsData {
   key: string;
 }
+// 閉じるだけのお知らせ。呼び出し元の画面が消えた後も出したいときに使う。
+interface DialogInfoData {
+  code: string;
+}
 interface Dialog {
+  info?: DialogInfoData;
   alert?: DialogAlertData;
   error?: DialogErrorData;
   tips?: DialogTipsData;
@@ -33,6 +38,9 @@ export const useDialogStore = defineStore("dialogStore", () => {
   const setAlert = (params: DialogAlertData) => {
     dialog.value = { alert: params };
   };
+  const setInfo = (params: DialogInfoData) => {
+    dialog.value = { info: params };
+  };
   const setErrorMessage = (params: DialogErrorData) => {
     dialog.value = { error: params };
   };
@@ -44,6 +52,7 @@ export const useDialogStore = defineStore("dialogStore", () => {
     dialog,
     resetDialog,
     setAlert,
+    setInfo,
     setErrorMessage,
     setTips,
   };
